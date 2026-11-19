@@ -94,12 +94,12 @@ class MPCwPCILPSolver:
                     vtype=GRB.CONTINUOUS, lb=-GRB.INFINITY, name=f"y_{o}_{pi}")
 
         # z[o, o', pi] : x[o,o'] * y[o', pi]
-        for o in objs:
-            for o_p in objs:
-                if o != o_p:
-                    for pi in self.all_plans:
-                        self.z_vars[o, o_p, pi] = self.model.addVar(
-                            vtype=GRB.CONTINUOUS, lb=-GRB.INFINITY, name=f"z_{o}_{o_p}_{pi}")
+        # for o in objs:
+        #     for o_p in objs:
+        #         if o != o_p:
+        #             for pi in self.all_plans:
+        #                 self.z_vars[o, o_p, pi] = self.model.addVar(
+        #                     vtype=GRB.CONTINUOUS, lb=-GRB.INFINITY, name=f"z_{o}_{o_p}_{pi}")
 
         # g[o', pi, pi']; 1 = y[o', pi] > y[o', pi']
         comparisons_needing_g = [(pi, pi_p) for pi, pi_p, r in self.comparisons if r in (1, '?')]
@@ -146,43 +146,48 @@ class MPCwPCILPSolver:
 
         for o in objs:
             for pi in self.all_plans:
-                base_val = self.plan_values[pi][o]
+                #base_val = self.plan_values[pi][o]
 
-                for o_p in objs:
-                    if o_p == o:
-                        continue
-                    z = self.z_vars[o, o_p, pi]
-                    x = self.x_vars[o, o_p]
-                    v_op_pi = self.plan_values[pi][o_p]
-
-                    if self.use_big_m:
-                        # z <= M * x
-                        self.model.addConstr(z <= self.M * x,
-                                             name=f"z_ub_Mx_{o}_{o_p}_{pi}")
-                        # z >= -M * x
-                        self.model.addConstr(z >= -self.M * x,
-                                             name=f"z_lb_Mx_{o}_{o_p}_{pi}")
-                        # z <= v + M*(1 - x)   => when x=1, z <= v
-                        self.model.addConstr(z <= v_op_pi + self.M * (1 - x),
-                                             name=f"z_ub_val_{o}_{o_p}_{pi}")
-                        # z >= v - M*(1 - x)   => when x=1, z >= v
-                        self.model.addConstr(z >= v_op_pi - self.M * (1 - x),
-                                             name=f"z_lb_val_{o}_{o_p}_{pi}")
-                    else:
-                        # Indicator: x=1 => z = v_op_pi
-                        self.model.addGenConstrIndicator(
-                            x, True, z == v_op_pi,
-                            name=f"z_ind_on_{o}_{o_p}_{pi}")
-                        # Indicator: x=0 => z = 0
-                        self.model.addGenConstrIndicator(
-                            x, False, z == 0.0,
-                            name=f"z_ind_off_{o}_{o_p}_{pi}")
-
-                # y[o, pi] = V^pi_o + sum z[o, o', pi]
                 self.model.addConstr(
-                    self.y_vars[o, pi] == base_val + gp.quicksum(
-                        self.z_vars[o, o_p, pi] for o_p in objs if o_p != o),
+                    self.y_vars[o, pi] == self.plan_values[pi][o] + gp.quicksum(
+                        self.x_vars[o, o_p]*self.plan_values[pi][o_p] for o_p in objs if o_p != o),
                     name=f"y_def_{o}_{pi}")
+
+                # for o_p in objs:
+                #     if o_p == o:
+                #         continue
+                #     z = self.z_vars[o, o_p, pi]
+                #     x = self.x_vars[o, o_p]
+                #     v_op_pi = self.plan_values[pi][o_p]
+                #
+                #     if self.use_big_m:
+                #         # z <= M * x
+                #         self.model.addConstr(z <= self.M * x,
+                #                              name=f"z_ub_Mx_{o}_{o_p}_{pi}")
+                #         # z >= -M * x
+                #         self.model.addConstr(z >= -self.M * x,
+                #                              name=f"z_lb_Mx_{o}_{o_p}_{pi}")
+                #         # z <= v + M*(1 - x)   => when x=1, z <= v
+                #         self.model.addConstr(z <= v_op_pi + self.M * (1 - x),
+                #                              name=f"z_ub_val_{o}_{o_p}_{pi}")
+                #         # z >= v - M*(1 - x)   => when x=1, z >= v
+                #         self.model.addConstr(z >= v_op_pi - self.M * (1 - x),
+                #                              name=f"z_lb_val_{o}_{o_p}_{pi}")
+                #     else:
+                #         # Indicator: x=1 => z = v_op_pi
+                #         self.model.addGenConstrIndicator(
+                #             x, True, z == v_op_pi,
+                #             name=f"z_ind_on_{o}_{o_p}_{pi}")
+                #         # Indicator: x=0 => z = 0
+                #         self.model.addGenConstrIndicator(
+                #             x, False, z == 0.0,
+                #             name=f"z_ind_off_{o}_{o_p}_{pi}")
+                #
+                # # y[o, pi] = V^pi_o + sum z[o, o', pi]
+                # self.model.addConstr(
+                #     self.y_vars[o, pi] == base_val + gp.quicksum(
+                #         self.z_vars[o, o_p, pi] for o_p in objs if o_p != o),
+                #     name=f"y_def_{o}_{pi}")
 
     def _add_comparison_constraints(self):
         for pi, pi_p, r in self.comparisons:
