@@ -278,7 +278,7 @@ def build_random_floorplan_mornp_instance(
     construction_time = build_end - build_start
 
     instance = MORNPInstance(
-        objectives=selected_objectives,
+        objectives=total_objectives,
         plan_values=plan_values,
         positive_plans=positive_plans,
         negative_plans=negative_plans,

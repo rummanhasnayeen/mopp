@@ -302,3 +302,143 @@ def derive_mornp_instance(pool: SharedPool) -> Tuple[MORNPInstance, Dict]:
     }
 
     return instance, metadata
+
+
+def extend_mopp_comparisons(
+    pool: SharedPool,
+    previous_metadata: Dict,
+    new_num_comparisons: int,
+    label_mix: Tuple[float, float, float] = (0.30, 0.20, 0.50),
+    seed: int = None,
+) -> Tuple[MOPPInstance, Dict]:
+    """
+    Extend a comparison sample previously produced by derive_mopp_instance()
+    to a larger `new_num_comparisons`, so the smaller sample is a strict
+    subset of the returned larger one -- added as a standalone function so
+    derive_mopp_instance() itself is never modified. Reuses its
+    _relation_under_omega() helper and re-implements the same top-up
+    sampling approach against the already-accepted comparisons in
+    `previous_metadata` (as returned by derive_mopp_instance or a prior call
+    to this function) instead of starting from scratch.
+    """
+    rng = random.Random(seed if seed is not None else pool.seed + 2)
+
+    frac_one, frac_zero, frac_q = label_mix
+    if abs((frac_one + frac_zero + frac_q) - 1.0) > 1e-6:
+        raise ValueError("label_mix fractions must sum to 1.0")
+
+    previous_comparisons = previous_metadata["comparisons"]
+    if new_num_comparisons < len(previous_comparisons):
+        raise ValueError(
+            "new_num_comparisons must be >= the previous comparison count"
+        )
+
+    target_ones = int(round(frac_one * new_num_comparisons))
+    target_zeros = int(round(frac_zero * new_num_comparisons))
+    target_q = new_num_comparisons - target_ones - target_zeros
+
+    omega = pool.omega_star
+
+    # Reconstruct prior state from the previous call's metadata.
+    zeros: List[Tuple[str, str, ComparisonLabel]] = list(
+        previous_metadata["forced_indifference_pairs"]
+    )
+    ones: List[Tuple[str, str, ComparisonLabel]] = [
+        c for c in previous_comparisons if c[2] == 1
+    ]
+    qs: List[Tuple[str, str, ComparisonLabel]] = [
+        c for c in previous_comparisons if c[2] == "?"
+    ]
+
+    seen = set()
+    for p, q, _ in previous_comparisons:
+        seen.add((p, q))
+
+    # Every plan already referenced by an existing comparison (r=1, r=0, or
+    # r=?) must be protected from new tie construction below: tying it to
+    # another plan overwrites its values, which would silently invalidate
+    # whatever earlier comparison already relies on its original values.
+    used_tie_plans = set()
+    for p, q, _ in previous_comparisons:
+        used_tie_plans.add(p)
+        used_tie_plans.add(q)
+
+    # ---- Top up zeros (r=0) if the new target is larger ----
+    new_zeros_needed = target_zeros - len(zeros)
+    if new_zeros_needed > 0:
+        available_plans = [p for p in pool.plans if p not in used_tie_plans]
+        if 2 * new_zeros_needed > len(available_plans):
+            raise ValueError(
+                "not enough unused plans to construct the additional "
+                "indifference pairs needed; increase num_plans or lower "
+                "the r=0 target fraction."
+            )
+        shuffled = available_plans[:]
+        rng.shuffle(shuffled)
+        for idx in range(new_zeros_needed):
+            a, b = shuffled[2 * idx], shuffled[2 * idx + 1]
+            for o in omega:
+                pool.values[b][o] = pool.values[a][o]
+            zeros.append((a, b, 0))
+            seen.add((a, b))
+
+    # ---- Top up ones/qs via the same rejection-sampling approach used by
+    #      derive_mopp_instance(), continuing from the pre-seeded state ----
+    max_attempts = max(200_000, new_num_comparisons * 400)
+    attempts = 0
+    while len(ones) + len(qs) < target_ones + target_q and attempts < max_attempts:
+        attempts += 1
+        p, q = rng.sample(pool.plans, 2)
+        if (p, q) in seen or (q, p) in seen:
+            continue
+
+        rel = _relation_under_omega(pool.values, omega, p, q)
+        if rel == 1 and len(ones) < target_ones:
+            ones.append((p, q, 1)); seen.add((p, q))
+        elif rel == -1 and len(ones) < target_ones:
+            ones.append((q, p, 1)); seen.add((q, p))
+        elif rel == "?" and len(qs) < target_q:
+            qs.append((p, q, "?")); seen.add((p, q))
+
+    comparisons = zeros + ones + qs
+    if len(comparisons) < new_num_comparisons:
+        raise RuntimeError(
+            f"Could only extend to {len(comparisons)}/{new_num_comparisons} "
+            f"comparisons after {attempts} sampling attempts "
+            f"(r=1: {len(ones)}/{target_ones}, r=?: {len(qs)}/{target_q}). "
+            "Try increasing num_plans, lowering new_num_comparisons, or "
+            "adjusting the label mix."
+        )
+    rng.shuffle(comparisons)
+
+    total = len(comparisons)
+    count_r1 = sum(1 for _, _, r in comparisons if r == 1)
+    count_r0 = sum(1 for _, _, r in comparisons if r == 0)
+    count_rq = sum(1 for _, _, r in comparisons if r == "?")
+
+    achieved = {
+        "num_comparisons": total,
+        "count_r1": count_r1,
+        "count_r0": count_r0,
+        "count_rq": count_rq,
+        "pct_r1": count_r1 / total,
+        "pct_r0": count_r0 / total,
+        "pct_rq": count_rq / total,
+    }
+
+    instance = MOPPInstance(
+        objectives=pool.objectives,
+        plans=pool.plans,
+        values=pool.values,
+        comparisons=comparisons,
+        k=len(pool.objectives),  # placeholder; overwritten by the optimal-t search
+    )
+
+    metadata = {
+        "target_label_mix": {"r1": frac_one, "r0": frac_zero, "rq": frac_q},
+        "achieved_label_mix": achieved,
+        "comparisons": comparisons,
+        "forced_indifference_pairs": zeros,
+    }
+
+    return instance, metadata

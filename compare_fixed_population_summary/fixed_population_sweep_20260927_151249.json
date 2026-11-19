@@ -1,0 +1,945 @@
+[
+  {
+    "round": 1,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 60,
+    "mopp_half": {
+      "num_comparisons": 15,
+      "achieved_label_mix": {
+        "num_comparisons": 15,
+        "count_r1": 1,
+        "count_r0": 3,
+        "count_rq": 11,
+        "pct_r1": 0.06666666666666667,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7333333333333333
+      },
+      "optimal_t": 3,
+      "omega_size": 3,
+      "omega": [
+        "o4",
+        "o7",
+        "o27"
+      ],
+      "num_vars": 120,
+      "num_clauses": 283,
+      "total_solve_time_sec": 0.007131874968763441
+    },
+    "mopp_full": {
+      "num_comparisons": 30,
+      "achieved_label_mix": {
+        "num_comparisons": 30,
+        "count_r1": 1,
+        "count_r0": 6,
+        "count_rq": 23,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 4,
+      "omega_size": 4,
+      "omega": [
+        "o3",
+        "o4",
+        "o10",
+        "o25"
+      ],
+      "num_vars": 150,
+      "num_clauses": 414,
+      "total_solve_time_sec": 0.010827000020071864
+    },
+    "mornp": {
+      "positive_count": 59,
+      "negative_count": 1,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o5",
+        "o8",
+        "o11",
+        "o13",
+        "o14",
+        "o18",
+        "o22",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 46557,
+      "total_solve_time_sec": 1.4483950000139885
+    }
+  },
+  {
+    "round": 2,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 117,
+    "mopp_half": {
+      "num_comparisons": 30,
+      "achieved_label_mix": {
+        "num_comparisons": 30,
+        "count_r1": 1,
+        "count_r0": 6,
+        "count_rq": 23,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 4,
+      "omega_size": 4,
+      "omega": [
+        "o5",
+        "o13",
+        "o14",
+        "o18"
+      ],
+      "num_vars": 150,
+      "num_clauses": 412,
+      "total_solve_time_sec": 0.009251250012312084
+    },
+    "mopp_full": {
+      "num_comparisons": 60,
+      "achieved_label_mix": {
+        "num_comparisons": 60,
+        "count_r1": 2,
+        "count_r0": 12,
+        "count_rq": 46,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 5,
+      "omega_size": 5,
+      "omega": [
+        "o3",
+        "o7",
+        "o14",
+        "o18",
+        "o27"
+      ],
+      "num_vars": 180,
+      "num_clauses": 621,
+      "total_solve_time_sec": 0.010215958987828344
+    },
+    "mornp": {
+      "positive_count": 112,
+      "negative_count": 5,
+      "optimal_t": 10,
+      "omega_size": 10,
+      "omega": [
+        "o2",
+        "o3",
+        "o5",
+        "o11",
+        "o12",
+        "o16",
+        "o21",
+        "o23",
+        "o26",
+        "o30"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 330,
+      "num_clauses": 168801,
+      "total_solve_time_sec": 7.502211041981354
+    }
+  },
+  {
+    "round": 3,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 175,
+    "mopp_half": {
+      "num_comparisons": 45,
+      "achieved_label_mix": {
+        "num_comparisons": 45,
+        "count_r1": 2,
+        "count_r0": 9,
+        "count_rq": 34,
+        "pct_r1": 0.044444444444444446,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7555555555555555
+      },
+      "optimal_t": 5,
+      "omega_size": 5,
+      "omega": [
+        "o5",
+        "o14",
+        "o18",
+        "o20",
+        "o27"
+      ],
+      "num_vars": 180,
+      "num_clauses": 544,
+      "total_solve_time_sec": 0.01945608400274068
+    },
+    "mopp_full": {
+      "num_comparisons": 90,
+      "achieved_label_mix": {
+        "num_comparisons": 90,
+        "count_r1": 3,
+        "count_r0": 18,
+        "count_rq": 69,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o7",
+        "o13",
+        "o14",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 829,
+      "total_solve_time_sec": 0.019528042001184076
+    },
+    "mornp": {
+      "positive_count": 159,
+      "negative_count": 16,
+      "optimal_t": 11,
+      "omega_size": 11,
+      "omega": [
+        "o1",
+        "o4",
+        "o7",
+        "o9",
+        "o13",
+        "o16",
+        "o19",
+        "o20",
+        "o24",
+        "o27",
+        "o30"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 360,
+      "num_clauses": 342408,
+      "total_solve_time_sec": 19.43070050003007
+    }
+  },
+  {
+    "round": 4,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 226,
+    "mopp_half": {
+      "num_comparisons": 60,
+      "achieved_label_mix": {
+        "num_comparisons": 60,
+        "count_r1": 2,
+        "count_r0": 12,
+        "count_rq": 46,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o5",
+        "o10",
+        "o13",
+        "o18",
+        "o19",
+        "o20"
+      ],
+      "num_vars": 210,
+      "num_clauses": 688,
+      "total_solve_time_sec": 0.024233957985416055
+    },
+    "mopp_full": {
+      "num_comparisons": 120,
+      "achieved_label_mix": {
+        "num_comparisons": 120,
+        "count_r1": 4,
+        "count_r0": 24,
+        "count_rq": 92,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o4",
+        "o10",
+        "o13",
+        "o18",
+        "o19",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 988,
+      "total_solve_time_sec": 0.023248166020493954
+    },
+    "mornp": {
+      "positive_count": 207,
+      "negative_count": 19,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o1",
+        "o5",
+        "o8",
+        "o10",
+        "o14",
+        "o19",
+        "o20",
+        "o24",
+        "o26",
+        "o27",
+        "o29",
+        "o30"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 579514,
+      "total_solve_time_sec": 73.16851679200772
+    }
+  },
+  {
+    "round": 5,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 279,
+    "mopp_half": {
+      "num_comparisons": 75,
+      "achieved_label_mix": {
+        "num_comparisons": 75,
+        "count_r1": 3,
+        "count_r0": 15,
+        "count_rq": 57,
+        "pct_r1": 0.04,
+        "pct_r0": 0.2,
+        "pct_rq": 0.76
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o3",
+        "o4",
+        "o7",
+        "o10",
+        "o13",
+        "o19"
+      ],
+      "num_vars": 210,
+      "num_clauses": 764,
+      "total_solve_time_sec": 0.023509374994318932
+    },
+    "mopp_full": {
+      "num_comparisons": 150,
+      "achieved_label_mix": {
+        "num_comparisons": 150,
+        "count_r1": 5,
+        "count_r0": 30,
+        "count_rq": 115,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o4",
+        "o7",
+        "o10",
+        "o18",
+        "o20",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 1142,
+      "total_solve_time_sec": 0.021444582962431014
+    },
+    "mornp": {
+      "positive_count": 246,
+      "negative_count": 33,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 821926,
+      "total_solve_time_sec": 65.20933150005294
+    }
+  },
+  {
+    "round": 6,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 327,
+    "mopp_half": {
+      "num_comparisons": 90,
+      "achieved_label_mix": {
+        "num_comparisons": 90,
+        "count_r1": 3,
+        "count_r0": 18,
+        "count_rq": 69,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 835,
+      "total_solve_time_sec": 0.023342708009295166
+    },
+    "mopp_full": {
+      "num_comparisons": 180,
+      "achieved_label_mix": {
+        "num_comparisons": 180,
+        "count_r1": 6,
+        "count_r0": 36,
+        "count_rq": 138,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o3",
+        "o5",
+        "o7",
+        "o14",
+        "o18",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 1296,
+      "total_solve_time_sec": 0.023298917047213763
+    },
+    "mornp": {
+      "positive_count": 279,
+      "negative_count": 48,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 1060860,
+      "total_solve_time_sec": 95.80883491697023
+    }
+  },
+  {
+    "round": 7,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 382,
+    "mopp_half": {
+      "num_comparisons": 105,
+      "achieved_label_mix": {
+        "num_comparisons": 105,
+        "count_r1": 4,
+        "count_r0": 21,
+        "count_rq": 80,
+        "pct_r1": 0.0380952380952381,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7619047619047619
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o3",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 210,
+      "num_clauses": 913,
+      "total_solve_time_sec": 0.027542209019884467
+    },
+    "mopp_full": {
+      "num_comparisons": 210,
+      "achieved_label_mix": {
+        "num_comparisons": 210,
+        "count_r1": 7,
+        "count_r0": 42,
+        "count_rq": 161,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o4",
+        "o7",
+        "o13",
+        "o18",
+        "o19",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 240,
+      "num_clauses": 1505,
+      "total_solve_time_sec": 0.030529042007401586
+    },
+    "mornp": {
+      "positive_count": 337,
+      "negative_count": 45,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 1543962,
+      "total_solve_time_sec": 145.89645004202612
+    }
+  },
+  {
+    "round": 8,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 440,
+    "mopp_half": {
+      "num_comparisons": 120,
+      "achieved_label_mix": {
+        "num_comparisons": 120,
+        "count_r1": 4,
+        "count_r0": 24,
+        "count_rq": 92,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 240,
+      "num_clauses": 1043,
+      "total_solve_time_sec": 0.024690666992682964
+    },
+    "mopp_full": {
+      "num_comparisons": 240,
+      "achieved_label_mix": {
+        "num_comparisons": 240,
+        "count_r1": 8,
+        "count_r0": 48,
+        "count_rq": 184,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o3",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o25"
+      ],
+      "num_vars": 240,
+      "num_clauses": 1657,
+      "total_solve_time_sec": 0.025368250033352524
+    },
+    "mornp": {
+      "positive_count": 358,
+      "negative_count": 82,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 1754068,
+      "total_solve_time_sec": 88.49108683300437
+    }
+  },
+  {
+    "round": 9,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 472,
+    "mopp_half": {
+      "num_comparisons": 135,
+      "achieved_label_mix": {
+        "num_comparisons": 135,
+        "count_r1": 5,
+        "count_r0": 27,
+        "count_rq": 103,
+        "pct_r1": 0.037037037037037035,
+        "pct_r0": 0.2,
+        "pct_rq": 0.762962962962963
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o14",
+        "o19",
+        "o20"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1187,
+      "total_solve_time_sec": 0.024802999978419393
+    },
+    "mopp_full": {
+      "num_comparisons": 270,
+      "achieved_label_mix": {
+        "num_comparisons": 270,
+        "count_r1": 9,
+        "count_r0": 54,
+        "count_rq": 207,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o14",
+        "o19",
+        "o20"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1861,
+      "total_solve_time_sec": 0.027053416008129716
+    },
+    "mornp": {
+      "positive_count": 410,
+      "negative_count": 62,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 2289411,
+      "total_solve_time_sec": 140.14337345800595
+    }
+  },
+  {
+    "round": 10,
+    "num_objectives": 30,
+    "omega_star_size": 12,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3",
+      "o7",
+      "o5",
+      "o19",
+      "o10"
+    ],
+    "num_touched_plans": 541,
+    "mopp_half": {
+      "num_comparisons": 150,
+      "achieved_label_mix": {
+        "num_comparisons": 150,
+        "count_r1": 5,
+        "count_r0": 30,
+        "count_rq": 115,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o4",
+        "o5",
+        "o7",
+        "o14",
+        "o19",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 1147,
+      "total_solve_time_sec": 0.023017583007458597
+    },
+    "mopp_full": {
+      "num_comparisons": 300,
+      "achieved_label_mix": {
+        "num_comparisons": 300,
+        "count_r1": 10,
+        "count_r0": 60,
+        "count_rq": 230,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o4",
+        "o5",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 2038,
+      "total_solve_time_sec": 0.02683887502644211
+    },
+    "mornp": {
+      "positive_count": 424,
+      "negative_count": 117,
+      "optimal_t": 12,
+      "omega_size": 12,
+      "omega": [
+        "o3",
+        "o4",
+        "o5",
+        "o7",
+        "o10",
+        "o13",
+        "o14",
+        "o18",
+        "o19",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 390,
+      "num_clauses": 2470360,
+      "total_solve_time_sec": 104.27296249999199
+    }
+  }
+]

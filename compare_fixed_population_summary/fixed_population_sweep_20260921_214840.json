@@ -1,0 +1,881 @@
+[
+  {
+    "round": 1,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 60,
+    "mopp_half": {
+      "num_comparisons": 15,
+      "achieved_label_mix": {
+        "num_comparisons": 15,
+        "count_r1": 1,
+        "count_r0": 3,
+        "count_rq": 11,
+        "pct_r1": 0.06666666666666667,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7333333333333333
+      },
+      "optimal_t": 3,
+      "omega_size": 3,
+      "omega": [
+        "o4",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 120,
+      "num_clauses": 299,
+      "total_solve_time_sec": 0.007476291968487203
+    },
+    "mopp_full": {
+      "num_comparisons": 30,
+      "achieved_label_mix": {
+        "num_comparisons": 30,
+        "count_r1": 1,
+        "count_r0": 6,
+        "count_rq": 23,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 4,
+      "omega_size": 4,
+      "omega": [
+        "o4",
+        "o14",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 150,
+      "num_clauses": 438,
+      "total_solve_time_sec": 0.00675283296732232
+    },
+    "mornp": {
+      "positive_count": 52,
+      "negative_count": 8,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o1",
+        "o6",
+        "o12",
+        "o17",
+        "o23",
+        "o24",
+        "o27",
+        "o28"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 36609,
+      "total_solve_time_sec": 1.5185769589734264
+    }
+  },
+  {
+    "round": 2,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 117,
+    "mopp_half": {
+      "num_comparisons": 30,
+      "achieved_label_mix": {
+        "num_comparisons": 30,
+        "count_r1": 1,
+        "count_r0": 6,
+        "count_rq": 23,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 4,
+      "omega_size": 4,
+      "omega": [
+        "o3",
+        "o4",
+        "o20",
+        "o27"
+      ],
+      "num_vars": 150,
+      "num_clauses": 438,
+      "total_solve_time_sec": 0.011033165967091918
+    },
+    "mopp_full": {
+      "num_comparisons": 60,
+      "achieved_label_mix": {
+        "num_comparisons": 60,
+        "count_r1": 2,
+        "count_r0": 12,
+        "count_rq": 46,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 5,
+      "omega_size": 5,
+      "omega": [
+        "o3",
+        "o4",
+        "o14",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 180,
+      "num_clauses": 677,
+      "total_solve_time_sec": 0.013530249998439103
+    },
+    "mornp": {
+      "positive_count": 102,
+      "negative_count": 15,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 140809,
+      "total_solve_time_sec": 9.422658541006967
+    }
+  },
+  {
+    "round": 3,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 175,
+    "mopp_half": {
+      "num_comparisons": 45,
+      "achieved_label_mix": {
+        "num_comparisons": 45,
+        "count_r1": 2,
+        "count_r0": 9,
+        "count_rq": 34,
+        "pct_r1": 0.044444444444444446,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7555555555555555
+      },
+      "optimal_t": 5,
+      "omega_size": 5,
+      "omega": [
+        "o13",
+        "o14",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 180,
+      "num_clauses": 589,
+      "total_solve_time_sec": 0.015217375010251999
+    },
+    "mopp_full": {
+      "num_comparisons": 90,
+      "achieved_label_mix": {
+        "num_comparisons": 90,
+        "count_r1": 3,
+        "count_r0": 18,
+        "count_rq": 69,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 912,
+      "total_solve_time_sec": 0.017011582967825234
+    },
+    "mornp": {
+      "positive_count": 111,
+      "negative_count": 64,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 172342,
+      "total_solve_time_sec": 8.722916250000708
+    }
+  },
+  {
+    "round": 4,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 226,
+    "mopp_half": {
+      "num_comparisons": 60,
+      "achieved_label_mix": {
+        "num_comparisons": 60,
+        "count_r1": 2,
+        "count_r0": 12,
+        "count_rq": 46,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 210,
+      "num_clauses": 730,
+      "total_solve_time_sec": 0.029487291991245
+    },
+    "mopp_full": {
+      "num_comparisons": 120,
+      "achieved_label_mix": {
+        "num_comparisons": 120,
+        "count_r1": 4,
+        "count_r0": 24,
+        "count_rq": 92,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o18",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 1072,
+      "total_solve_time_sec": 0.024314832990057766
+    },
+    "mornp": {
+      "positive_count": 139,
+      "negative_count": 87,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 271008,
+      "total_solve_time_sec": 15.052045958000235
+    }
+  },
+  {
+    "round": 5,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 281,
+    "mopp_half": {
+      "num_comparisons": 75,
+      "achieved_label_mix": {
+        "num_comparisons": 75,
+        "count_r1": 3,
+        "count_r0": 15,
+        "count_rq": 57,
+        "pct_r1": 0.04,
+        "pct_r0": 0.2,
+        "pct_rq": 0.76
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 240,
+      "num_clauses": 874,
+      "total_solve_time_sec": 0.0292530829901807
+    },
+    "mopp_full": {
+      "num_comparisons": 150,
+      "achieved_label_mix": {
+        "num_comparisons": 150,
+        "count_r1": 5,
+        "count_r0": 30,
+        "count_rq": 115,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 240,
+      "num_clauses": 1307,
+      "total_solve_time_sec": 0.028144082985818386
+    },
+    "mornp": {
+      "positive_count": 151,
+      "negative_count": 130,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 324981,
+      "total_solve_time_sec": 27.744352916022763
+    }
+  },
+  {
+    "round": 6,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 324,
+    "mopp_half": {
+      "num_comparisons": 90,
+      "achieved_label_mix": {
+        "num_comparisons": 90,
+        "count_r1": 3,
+        "count_r0": 18,
+        "count_rq": 69,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 240,
+      "num_clauses": 965,
+      "total_solve_time_sec": 0.031830084044486284
+    },
+    "mopp_full": {
+      "num_comparisons": 180,
+      "achieved_label_mix": {
+        "num_comparisons": 180,
+        "count_r1": 6,
+        "count_r0": 36,
+        "count_rq": 138,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1565,
+      "total_solve_time_sec": 0.0305601250147447
+    },
+    "mornp": {
+      "positive_count": 165,
+      "negative_count": 159,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 391270,
+      "total_solve_time_sec": 24.185523249965627
+    }
+  },
+  {
+    "round": 7,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 377,
+    "mopp_half": {
+      "num_comparisons": 105,
+      "achieved_label_mix": {
+        "num_comparisons": 105,
+        "count_r1": 4,
+        "count_r0": 21,
+        "count_rq": 80,
+        "pct_r1": 0.0380952380952381,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7619047619047619
+      },
+      "optimal_t": 6,
+      "omega_size": 6,
+      "omega": [
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 210,
+      "num_clauses": 997,
+      "total_solve_time_sec": 0.032485583040397614
+    },
+    "mopp_full": {
+      "num_comparisons": 210,
+      "achieved_label_mix": {
+        "num_comparisons": 210,
+        "count_r1": 7,
+        "count_r0": 42,
+        "count_rq": 161,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1717,
+      "total_solve_time_sec": 0.03120249998755753
+    },
+    "mornp": {
+      "positive_count": 177,
+      "negative_count": 200,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 455230,
+      "total_solve_time_sec": 34.56367520801723
+    }
+  },
+  {
+    "round": 8,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 440,
+    "mopp_half": {
+      "num_comparisons": 120,
+      "achieved_label_mix": {
+        "num_comparisons": 120,
+        "count_r1": 4,
+        "count_r0": 24,
+        "count_rq": 92,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1188,
+      "total_solve_time_sec": 0.035516500007361174
+    },
+    "mopp_full": {
+      "num_comparisons": 240,
+      "achieved_label_mix": {
+        "num_comparisons": 240,
+        "count_r1": 8,
+        "count_r0": 48,
+        "count_rq": 184,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1884,
+      "total_solve_time_sec": 0.03330574999563396
+    },
+    "mornp": {
+      "positive_count": 222,
+      "negative_count": 218,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 709233,
+      "total_solve_time_sec": 72.2656522920006
+    }
+  },
+  {
+    "round": 9,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 464,
+    "mopp_half": {
+      "num_comparisons": 135,
+      "achieved_label_mix": {
+        "num_comparisons": 135,
+        "count_r1": 5,
+        "count_r0": 27,
+        "count_rq": 103,
+        "pct_r1": 0.037037037037037035,
+        "pct_r0": 0.2,
+        "pct_rq": 0.762962962962963
+      },
+      "optimal_t": 7,
+      "omega_size": 7,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o27"
+      ],
+      "num_vars": 240,
+      "num_clauses": 1238,
+      "total_solve_time_sec": 0.03638408303959295
+    },
+    "mopp_full": {
+      "num_comparisons": 270,
+      "achieved_label_mix": {
+        "num_comparisons": 270,
+        "count_r1": 9,
+        "count_r0": 54,
+        "count_rq": 207,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 2067,
+      "total_solve_time_sec": 0.0363489169976674
+    },
+    "mornp": {
+      "positive_count": 187,
+      "negative_count": 277,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 520402,
+      "total_solve_time_sec": 43.74923133297125
+    }
+  },
+  {
+    "round": 10,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 535,
+    "mopp_half": {
+      "num_comparisons": 150,
+      "achieved_label_mix": {
+        "num_comparisons": 150,
+        "count_r1": 5,
+        "count_r0": 30,
+        "count_rq": 115,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 1393,
+      "total_solve_time_sec": 0.03948737494647503
+    },
+    "mopp_full": {
+      "num_comparisons": 300,
+      "achieved_label_mix": {
+        "num_comparisons": 300,
+        "count_r1": 10,
+        "count_r0": 60,
+        "count_rq": 230,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 270,
+      "num_clauses": 2281,
+      "total_solve_time_sec": 0.03532012499636039
+    },
+    "mornp": {
+      "positive_count": 239,
+      "negative_count": 296,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o3",
+        "o4",
+        "o13",
+        "o14",
+        "o18",
+        "o20",
+        "o25",
+        "o27"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 836308,
+      "total_solve_time_sec": 42.712071917019784
+    }
+  }
+]

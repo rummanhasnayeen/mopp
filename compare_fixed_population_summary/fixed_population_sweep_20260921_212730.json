@@ -1,0 +1,84 @@
+[
+  {
+    "round": 1,
+    "num_objectives": 30,
+    "omega_star_size": 8,
+    "omega_star": [
+      "o4",
+      "o20",
+      "o18",
+      "o27",
+      "o14",
+      "o25",
+      "o13",
+      "o3"
+    ],
+    "num_touched_plans": 60,
+    "mopp_half": {
+      "num_comparisons": 15,
+      "achieved_label_mix": {
+        "num_comparisons": 15,
+        "count_r1": 1,
+        "count_r0": 3,
+        "count_rq": 11,
+        "pct_r1": 0.06666666666666667,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7333333333333333
+      },
+      "optimal_t": 3,
+      "omega_size": 3,
+      "omega": [
+        "o4",
+        "o20",
+        "o25"
+      ],
+      "num_vars": 120,
+      "num_clauses": 299,
+      "total_solve_time_sec": 0.018376833002548665
+    },
+    "mopp_full": {
+      "num_comparisons": 30,
+      "achieved_label_mix": {
+        "num_comparisons": 30,
+        "count_r1": 1,
+        "count_r0": 6,
+        "count_rq": 23,
+        "pct_r1": 0.03333333333333333,
+        "pct_r0": 0.2,
+        "pct_rq": 0.7666666666666667
+      },
+      "optimal_t": 4,
+      "omega_size": 4,
+      "omega": [
+        "o4",
+        "o14",
+        "o25",
+        "o27"
+      ],
+      "num_vars": 150,
+      "num_clauses": 438,
+      "total_solve_time_sec": 0.025514166976790875
+    },
+    "mornp": {
+      "positive_count": 52,
+      "negative_count": 8,
+      "optimal_t": 8,
+      "omega_size": 8,
+      "omega": [
+        "o1",
+        "o6",
+        "o12",
+        "o17",
+        "o23",
+        "o24",
+        "o27",
+        "o28"
+      ],
+      "certified_minimal": true,
+      "timed_out": false,
+      "num_vars": 270,
+      "num_clauses": 36609,
+      "total_solve_time_sec": 1.8122833750094287
+    }
+  }
+]

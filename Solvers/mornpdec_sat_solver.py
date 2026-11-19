@@ -18,24 +18,18 @@ class MORNPDECSATSolver:
 
         self.objectives = instance.objectives
         self.positive_plans = instance.positive_plans
+        self.negative_plans = instance.negative_plans
         self.sample_plans = instance.all_sample_plans
         self.k = instance.k
 
         # variable ids
         self.x_vars: Dict[str, int] = {}  # x_i
-        self.r_vars: Dict[Tuple[str, str, str], int] = {}  # r_(pi,pi',obj)
         self.t_vars: Dict[Tuple[int, int], int] = {}  # t_(i,j) for cardinality encoding
 
         self._init_x_vars()
 
     def _x(self, obj: str) -> int:
         return self.x_vars[obj]
-
-    def _r(self, pi: str, pi_prime: str, obj: str) -> int:
-        key = (pi, pi_prime, obj)
-        if key not in self.r_vars:
-            self.r_vars[key] = self.vpool.id(f"r::{pi}::{pi_prime}::{obj}")
-        return self.r_vars[key]
 
     def _t(self, i: int, j: int) -> int:
         key = (i, j)
@@ -53,38 +47,53 @@ class MORNPDECSATSolver:
         v_pi_prime = self.instance.plan_values[pi_prime][obj]
         return 1 if v_pi > v_pi_prime else 0
 
+    def _better_set(self, plan_a: str, plan_b: str) -> List[str]:
+        # G_{a,b} = { obj : V^a_obj > V^b_obj }, i.e. objectives on which
+        # plan_a is strictly better than plan_b.
+        values = self.instance.plan_values
+        return [
+            obj for obj in self.objectives
+            if values[plan_a][obj] > values[plan_b][obj]
+        ]
+
     def build_formula(self) -> None:
         #  Phi_S AND Phi_<=k
         self._add_pairwise_mornp_constraints()
         self._add_cardinality_constraint()
 
     def _add_pairwise_mornp_constraints(self) -> None:
-        # Phi(pi, pi'
+        # Case (a): pi in P+, pi' in P-.
+        #   Phi(pi,pi') = OR_{i in G_{pi,pi'}} x_i
+        # A single clause per pair -- no auxiliary variables. This enforces
+        # BOTH that pi' does not dominate pi AND that pi' is not indifferent
+        # to pi: if some selected objective strictly favors pi, pi' can
+        # neither match pi everywhere (indifference) nor be >= everywhere
+        # with a strict edge somewhere (domination). An empty G_{pi,pi'}
+        # means pi is never strictly better than pi' anywhere -- no Omega
+        # can satisfy this pair, so we add an empty (UNSAT-forcing) clause.
         for pi in self.positive_plans:
-            for pi_prime in self.sample_plans:
-                if pi == pi_prime:
+            for pi_prime in self.negative_plans:
+                better = self._better_set(pi, pi_prime)
+                if not better:
+                    self.cnf.append([])  # UNSAT
+                else:
+                    self.cnf.append([self._x(obj) for obj in better])
+
+        # Case (b): pi, pi'' both in P+, pi != pi'' (every ordered pair).
+        #   Phi(pi,pi'') = AND_{j in G_{pi'',pi}} ( NOT x_j OR OR_{i in G_{pi,pi''}} x_i )
+        # Enforces only that pi'' does not dominate pi -- ties between two
+        # positive plans are allowed, unlike case (a). If G_{pi'',pi} is
+        # empty, pi'' never strictly beats pi anywhere, so it trivially
+        # cannot dominate pi and no clauses are needed for this pair.
+        for pi in self.positive_plans:
+            for pi_double_prime in self.positive_plans:
+                if pi == pi_double_prime:
                     continue
-                r_clause: List[int] = []
-
-                for obj in self.objectives:
-                    x_i = self._x(obj)
-                    r_i = self._r(pi, pi_prime, obj)
-                    g_i = self.g_value(pi, pi_prime, obj)
-
-                    # r_i participates in the big OR
-                    r_clause.append(r_i)
-
-                    # (!r_i ∨ x_i)
-                    self.cnf.append([-r_i, x_i])
-
-                    if g_i == 1:
-                        # (!x_i ∨ !g_i ∨ r_i) becomes (!x_i ∨ r_i)
-                        self.cnf.append([-x_i, r_i])
-                    else:
-                        # (!r_i ∨ g_i) becomes (!r_i)
-                        self.cnf.append([-r_i])
-
-                self.cnf.append(r_clause)
+                pi_wins = self._better_set(pi, pi_double_prime)        # G_{pi,pi''}
+                pi2_wins = self._better_set(pi_double_prime, pi)       # G_{pi'',pi}
+                pi_wins_literals = [self._x(obj) for obj in pi_wins]
+                for obj_j in pi2_wins:
+                    self.cnf.append([-self._x(obj_j)] + pi_wins_literals)
 
     def _add_cardinality_constraint(self) -> None:
         # t_(i,j)
@@ -190,7 +199,23 @@ class MORNPDECSATSolver:
             for obj in self.objectives
         }
 
-    def print_pairwise_debug(self) -> None:
+    # Debug prints below are O(|P+|*|P+ U P-|*|O|) and O(|O|*k) respectively
+    # -- fine for small case-study instances, but at stress-test scale
+    # (hundreds of objectives/plans) they can emit tens of millions of
+    # lines from a single call, dwarfing the actual (now-cheap) SAT solve
+    # time. Skip automatically past this line-count threshold rather than
+    # silently hanging on print volume; still available for anyone who
+    # calls them directly with force=True on a large instance.
+    DEBUG_PRINT_LINE_THRESHOLD = 2_000
+
+    def print_pairwise_debug(self, force: bool = False) -> None:
+        estimated_lines = len(self.positive_plans) * len(self.sample_plans) * len(self.objectives)
+        if not force and estimated_lines > self.DEBUG_PRINT_LINE_THRESHOLD:
+            print(f"=== MORNP Pairwise g(pi, pi', i) constants: skipped "
+                  f"(|P+|*|P+ U P-|*|O| = {estimated_lines} exceeds "
+                  f"{self.DEBUG_PRINT_LINE_THRESHOLD}; pass force=True to print anyway) ===")
+            return
+
         print("=== MORNP Pairwise g(pi, pi', i) constants ===")
         for pi in self.positive_plans:
             for pi_prime in self.sample_plans:
@@ -199,14 +224,21 @@ class MORNPDECSATSolver:
                 for obj in self.objectives:
                     print(f"  g[{pi},{pi_prime},{obj}] = {g_map[obj]}")
 
-    def print_cardinality_debug(self, model: List[int]) -> None:
+    def print_cardinality_debug(self, model: List[int], force: bool = False) -> None:
         # t_(i,j) vars
+        n = len(self.objectives)
+        k = self.k
+
+        estimated_lines = n * k
+        if not force and estimated_lines > self.DEBUG_PRINT_LINE_THRESHOLD:
+            print(f"\n=== Cardinality t(i,j) variable values: skipped "
+                  f"(|O|*k = {estimated_lines} exceeds "
+                  f"{self.DEBUG_PRINT_LINE_THRESHOLD}; pass force=True to print anyway) ===")
+            return
+
         print("\n=== Cardinality t(i,j) variable values ===")
 
         model_set = set(model)
-
-        n = len(self.objectives)
-        k = self.k
 
         if k >= n:
             print("Cardinality constraint inactive (k >= n)")
@@ -245,13 +277,35 @@ class MORNPDECSATSolver:
         )
         return all_ge and one_gt
 
+    def _indifferent_under_objectives(
+        self,
+        plan_a: str,
+        plan_b: str,
+        selected_objectives: List[str],
+    ) -> bool:
+        """
+        Return True iff plan_a and plan_b have equal values on every
+        selected objective (indifferent under the certificate).
+        """
+        if not selected_objectives:
+            return True
+
+        values = self.instance.plan_values
+        return all(
+            values[plan_a][obj] == values[plan_b][obj]
+            for obj in selected_objectives
+        )
+
     def verify_certificate(self, selected_objectives: List[str]) -> Dict:
         """
         Verify the MORNP-DEC certificate Ω in polynomial time.
 
         Checks:
           1. |Ω| <= k
-          2. For every pi in P+, no pi' in P+ U P- dominates pi under Ω
+          2. For every pi in P+ and pi' in P-, pi' neither dominates nor is
+             indifferent to pi under Ω.
+          3. For every distinct pi, pi'' in P+, pi'' does not dominate pi
+             under Ω (indifference between two P+ plans is allowed).
         """
         unknown = [obj for obj in selected_objectives if obj not in self.objectives]
         if unknown:
@@ -276,15 +330,32 @@ class MORNPDECSATSolver:
 
         violations = []
 
+        # P- vs P+: pi' must neither dominate nor be indifferent to pi.
         for pi in self.positive_plans:
-            for pi_prime in self.sample_plans:
-                if pi == pi_prime:
-                    continue
-
+            for pi_prime in self.negative_plans:
                 if self._dominates_under_objectives(pi_prime, pi, selected_objectives):
                     violations.append({
                         "positive_plan": pi,
-                        "dominating_plan": pi_prime,
+                        "violating_plan": pi_prime,
+                        "type": "dominated_by_negative",
+                    })
+                elif self._indifferent_under_objectives(pi_prime, pi, selected_objectives):
+                    violations.append({
+                        "positive_plan": pi,
+                        "violating_plan": pi_prime,
+                        "type": "indifferent_to_negative",
+                    })
+
+        # P+ vs P+: pi'' must not dominate pi (indifference is allowed).
+        for pi in self.positive_plans:
+            for pi_double_prime in self.positive_plans:
+                if pi == pi_double_prime:
+                    continue
+                if self._dominates_under_objectives(pi_double_prime, pi, selected_objectives):
+                    violations.append({
+                        "positive_plan": pi,
+                        "violating_plan": pi_double_prime,
+                        "type": "dominated_by_positive",
                     })
 
         nondominance_ok = len(violations) == 0
@@ -293,7 +364,7 @@ class MORNPDECSATSolver:
             "verified": nondominance_ok,
             "cardinality_ok": True,
             "nondominance_ok": nondominance_ok,
-            "reason": None if nondominance_ok else "Some positive plan is dominated under the returned certificate.",
+            "reason": None if nondominance_ok else "Some positive plan is dominated by, or indifferent to, a disallowed plan under the returned certificate.",
             "violations": violations,
             "time_complexity": "O(|P+| * |P+ U P-| * |O|)",
         }
