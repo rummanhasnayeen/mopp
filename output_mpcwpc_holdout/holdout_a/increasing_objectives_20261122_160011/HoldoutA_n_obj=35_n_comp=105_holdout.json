@@ -1,0 +1,498 @@
+{
+  "title": "HoldoutA_n_obj=35_n_comp=105",
+  "header": {
+    "num_objectives": 35,
+    "training_comparisons": 105,
+    "heldout_comparisons": 11,
+    "pool_size": 1000,
+    "training_plans": 210,
+    "heldout_plans": 22,
+    "heldout_plans_disjoint_from_training": true
+  },
+  "solver_status": "OPTIMAL",
+  "train_label_counts": {
+    "preferred": 6,
+    "incomparable": 99,
+    "indifferent": 0
+  },
+  "ground_truth_edges": [
+    [
+      "o_2",
+      "o_1"
+    ],
+    [
+      "o_3",
+      "o_1"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_1"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_1"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ],
+    [
+      "o_21",
+      "o_1"
+    ],
+    [
+      "o_22",
+      "o_1"
+    ],
+    [
+      "o_23",
+      "o_1"
+    ],
+    [
+      "o_24",
+      "o_1"
+    ],
+    [
+      "o_25",
+      "o_1"
+    ],
+    [
+      "o_26",
+      "o_1"
+    ],
+    [
+      "o_27",
+      "o_1"
+    ],
+    [
+      "o_28",
+      "o_1"
+    ],
+    [
+      "o_29",
+      "o_1"
+    ],
+    [
+      "o_30",
+      "o_1"
+    ],
+    [
+      "o_31",
+      "o_1"
+    ],
+    [
+      "o_32",
+      "o_1"
+    ],
+    [
+      "o_33",
+      "o_1"
+    ],
+    [
+      "o_34",
+      "o_1"
+    ],
+    [
+      "o_35",
+      "o_1"
+    ]
+  ],
+  "recovered_edges": [
+    [
+      "o_2",
+      "o_17"
+    ],
+    [
+      "o_3",
+      "o_1"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_1"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_2"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ],
+    [
+      "o_21",
+      "o_1"
+    ],
+    [
+      "o_22",
+      "o_1"
+    ],
+    [
+      "o_23",
+      "o_1"
+    ],
+    [
+      "o_24",
+      "o_1"
+    ],
+    [
+      "o_25",
+      "o_1"
+    ],
+    [
+      "o_26",
+      "o_1"
+    ],
+    [
+      "o_27",
+      "o_1"
+    ],
+    [
+      "o_28",
+      "o_1"
+    ],
+    [
+      "o_29",
+      "o_1"
+    ],
+    [
+      "o_30",
+      "o_1"
+    ],
+    [
+      "o_31",
+      "o_1"
+    ],
+    [
+      "o_32",
+      "o_1"
+    ],
+    [
+      "o_33",
+      "o_1"
+    ],
+    [
+      "o_34",
+      "o_1"
+    ],
+    [
+      "o_35",
+      "o_1"
+    ]
+  ],
+  "recovery": {
+    "available": true,
+    "gt_size": 34,
+    "recovered_size": 34,
+    "gt_edges_recovered": 32,
+    "recall": 0.9411764705882353,
+    "precision": 0.9411764705882353,
+    "fraction": "32/34",
+    "extra_edges": [
+      [
+        "o_17",
+        "o_2"
+      ],
+      [
+        "o_2",
+        "o_17"
+      ]
+    ],
+    "missed_edges": [
+      [
+        "o_17",
+        "o_1"
+      ],
+      [
+        "o_2",
+        "o_1"
+      ]
+    ],
+    "exact_match": false
+  },
+  "heldout": {
+    "num_heldout": 11,
+    "gt_label_distribution": {
+      "preferred": 0,
+      "incomparable": 11,
+      "indifferent": 0
+    },
+    "available": true,
+    "consistent": 11,
+    "fraction": "11/11",
+    "by_gt_label": {
+      "1": "0/0",
+      "0": "0/0",
+      "?": "11/11"
+    },
+    "rows": [
+      {
+        "pair": [
+          "p126",
+          "p848"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p90",
+          "p309"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p55",
+          "p561"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p315",
+          "p909"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p627",
+          "p751"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p547",
+          "p799"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p563",
+          "p593"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p279",
+          "p633"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p994",
+          "p82"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p899",
+          "p503"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p952",
+          "p569"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      }
+    ]
+  },
+  "heldout_pairs": [
+    [
+      "p126",
+      "p848",
+      "?"
+    ],
+    [
+      "p90",
+      "p309",
+      "?"
+    ],
+    [
+      "p55",
+      "p561",
+      "?"
+    ],
+    [
+      "p315",
+      "p909",
+      "?"
+    ],
+    [
+      "p627",
+      "p751",
+      "?"
+    ],
+    [
+      "p547",
+      "p799",
+      "?"
+    ],
+    [
+      "p563",
+      "p593",
+      "?"
+    ],
+    [
+      "p279",
+      "p633",
+      "?"
+    ],
+    [
+      "p994",
+      "p82",
+      "?"
+    ],
+    [
+      "p899",
+      "p503",
+      "?"
+    ],
+    [
+      "p952",
+      "p569",
+      "?"
+    ]
+  ]
+}

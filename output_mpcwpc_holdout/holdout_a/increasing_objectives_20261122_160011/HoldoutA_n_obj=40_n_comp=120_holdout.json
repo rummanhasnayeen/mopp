@@ -1,0 +1,600 @@
+{
+  "title": "HoldoutA_n_obj=40_n_comp=120",
+  "header": {
+    "num_objectives": 40,
+    "training_comparisons": 120,
+    "heldout_comparisons": 12,
+    "pool_size": 1000,
+    "training_plans": 240,
+    "heldout_plans": 24,
+    "heldout_plans_disjoint_from_training": true
+  },
+  "solver_status": "OPTIMAL",
+  "train_label_counts": {
+    "preferred": 6,
+    "incomparable": 114,
+    "indifferent": 0
+  },
+  "ground_truth_edges": [
+    [
+      "o_2",
+      "o_1"
+    ],
+    [
+      "o_3",
+      "o_1"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_1"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_1"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ],
+    [
+      "o_21",
+      "o_1"
+    ],
+    [
+      "o_22",
+      "o_1"
+    ],
+    [
+      "o_23",
+      "o_1"
+    ],
+    [
+      "o_24",
+      "o_1"
+    ],
+    [
+      "o_25",
+      "o_1"
+    ],
+    [
+      "o_26",
+      "o_1"
+    ],
+    [
+      "o_27",
+      "o_1"
+    ],
+    [
+      "o_28",
+      "o_1"
+    ],
+    [
+      "o_29",
+      "o_1"
+    ],
+    [
+      "o_30",
+      "o_1"
+    ],
+    [
+      "o_31",
+      "o_1"
+    ],
+    [
+      "o_32",
+      "o_1"
+    ],
+    [
+      "o_33",
+      "o_1"
+    ],
+    [
+      "o_34",
+      "o_1"
+    ],
+    [
+      "o_35",
+      "o_1"
+    ],
+    [
+      "o_36",
+      "o_1"
+    ],
+    [
+      "o_37",
+      "o_1"
+    ],
+    [
+      "o_38",
+      "o_1"
+    ],
+    [
+      "o_39",
+      "o_1"
+    ],
+    [
+      "o_40",
+      "o_1"
+    ]
+  ],
+  "recovered_edges": [
+    [
+      "o_2",
+      "o_29"
+    ],
+    [
+      "o_3",
+      "o_33"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_38"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_1"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ],
+    [
+      "o_21",
+      "o_1"
+    ],
+    [
+      "o_22",
+      "o_1"
+    ],
+    [
+      "o_23",
+      "o_1"
+    ],
+    [
+      "o_24",
+      "o_1"
+    ],
+    [
+      "o_25",
+      "o_1"
+    ],
+    [
+      "o_26",
+      "o_40"
+    ],
+    [
+      "o_27",
+      "o_1"
+    ],
+    [
+      "o_28",
+      "o_1"
+    ],
+    [
+      "o_29",
+      "o_2"
+    ],
+    [
+      "o_30",
+      "o_1"
+    ],
+    [
+      "o_31",
+      "o_1"
+    ],
+    [
+      "o_34",
+      "o_1"
+    ],
+    [
+      "o_35",
+      "o_1"
+    ],
+    [
+      "o_36",
+      "o_1"
+    ],
+    [
+      "o_37",
+      "o_33"
+    ],
+    [
+      "o_38",
+      "o_14"
+    ],
+    [
+      "o_39",
+      "o_1"
+    ],
+    [
+      "o_40",
+      "o_26"
+    ]
+  ],
+  "recovery": {
+    "available": true,
+    "gt_size": 39,
+    "recovered_size": 37,
+    "gt_edges_recovered": 29,
+    "recall": 0.7435897435897436,
+    "precision": 0.7837837837837838,
+    "fraction": "29/39",
+    "extra_edges": [
+      [
+        "o_14",
+        "o_38"
+      ],
+      [
+        "o_2",
+        "o_29"
+      ],
+      [
+        "o_26",
+        "o_40"
+      ],
+      [
+        "o_29",
+        "o_2"
+      ],
+      [
+        "o_3",
+        "o_33"
+      ],
+      [
+        "o_37",
+        "o_33"
+      ],
+      [
+        "o_38",
+        "o_14"
+      ],
+      [
+        "o_40",
+        "o_26"
+      ]
+    ],
+    "missed_edges": [
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_26",
+        "o_1"
+      ],
+      [
+        "o_29",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_32",
+        "o_1"
+      ],
+      [
+        "o_33",
+        "o_1"
+      ],
+      [
+        "o_37",
+        "o_1"
+      ],
+      [
+        "o_38",
+        "o_1"
+      ],
+      [
+        "o_40",
+        "o_1"
+      ]
+    ],
+    "exact_match": false
+  },
+  "heldout": {
+    "num_heldout": 12,
+    "gt_label_distribution": {
+      "preferred": 2,
+      "incomparable": 10,
+      "indifferent": 0
+    },
+    "available": true,
+    "consistent": 10,
+    "fraction": "10/12",
+    "by_gt_label": {
+      "1": "0/2",
+      "0": "0/0",
+      "?": "10/10"
+    },
+    "rows": [
+      {
+        "pair": [
+          "p693",
+          "p912"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p478",
+          "p408"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p676",
+          "p993"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p299",
+          "p491"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p193",
+          "p130"
+        ],
+        "gt_label": 1,
+        "label_under_preorder": "?",
+        "consistent": false
+      },
+      {
+        "pair": [
+          "p15",
+          "p981"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p468",
+          "p424"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p977",
+          "p869"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p317",
+          "p123"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p203",
+          "p35"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p188",
+          "p412"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p842",
+          "p951"
+        ],
+        "gt_label": 1,
+        "label_under_preorder": "?",
+        "consistent": false
+      }
+    ]
+  },
+  "heldout_pairs": [
+    [
+      "p693",
+      "p912",
+      "?"
+    ],
+    [
+      "p478",
+      "p408",
+      "?"
+    ],
+    [
+      "p676",
+      "p993",
+      "?"
+    ],
+    [
+      "p299",
+      "p491",
+      "?"
+    ],
+    [
+      "p193",
+      "p130",
+      1
+    ],
+    [
+      "p15",
+      "p981",
+      "?"
+    ],
+    [
+      "p468",
+      "p424",
+      "?"
+    ],
+    [
+      "p977",
+      "p869",
+      "?"
+    ],
+    [
+      "p317",
+      "p123",
+      "?"
+    ],
+    [
+      "p203",
+      "p35",
+      "?"
+    ],
+    [
+      "p188",
+      "p412",
+      "?"
+    ],
+    [
+      "p842",
+      "p951",
+      1
+    ]
+  ]
+}

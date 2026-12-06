@@ -1,0 +1,45 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=55_n_comp=165
+======================================================================
+num_objectives: 55
+training_comparisons: 165
+testing_comparisons: 17
+pool_size: 1000
+training_plans: 330
+testing_plans: 34
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 6, 'incomparable': 159, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 1, 'incomparable': 16, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 54
+Recovered preorder size |R|: 50
+Recovered ground-truth edges |G∩R|: 39
+Fraction of ground truth recovered: 39/54 = 0.7222
+Precision |G∩R|/|R|: 0.7800
+Exact match R == G: False
+Missed ground-truth edges (15): ['o_1 >= o_11', 'o_1 >= o_13', 'o_1 >= o_17', 'o_1 >= o_24', 'o_1 >= o_28', 'o_1 >= o_31', 'o_1 >= o_32', 'o_1 >= o_36', 'o_1 >= o_38', 'o_1 >= o_42', 'o_1 >= o_47', 'o_1 >= o_52', 'o_1 >= o_55', 'o_1 >= o_8', 'o_1 >= o_9']
+Extra (non-ground-truth) edges (11): ['o_17 >= o_11', 'o_32 >= o_13', 'o_9 >= o_24', 'o_9 >= o_28', 'o_17 >= o_31', 'o_13 >= o_32', 'o_17 >= o_42', 'o_36 >= o_47', 'o_36 >= o_52', 'o_9 >= o_55', 'o_38 >= o_8']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 17
+Consistent with recovered preorder: 16/17
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/1', '0': '0/0', '?': '16/16'}
+  (p84, p97) gt=? under_recovered=? consistent=True
+  (p571, p698) gt=1 under_recovered=? consistent=False
+  (p295, p32) gt=? under_recovered=? consistent=True
+  (p649, p516) gt=? under_recovered=? consistent=True
+  (p421, p883) gt=? under_recovered=? consistent=True
+  (p914, p63) gt=? under_recovered=? consistent=True
+  (p454, p169) gt=? under_recovered=? consistent=True
+  (p45, p19) gt=? under_recovered=? consistent=True
+  (p677, p498) gt=? under_recovered=? consistent=True
+  (p334, p672) gt=? under_recovered=? consistent=True
+  (p546, p40) gt=? under_recovered=? consistent=True
+  (p447, p933) gt=? under_recovered=? consistent=True
+  (p839, p774) gt=? under_recovered=? consistent=True
+  (p991, p104) gt=? under_recovered=? consistent=True
+  (p591, p425) gt=? under_recovered=? consistent=True
+  (p499, p46) gt=? under_recovered=? consistent=True
+  (p299, p52) gt=? under_recovered=? consistent=True

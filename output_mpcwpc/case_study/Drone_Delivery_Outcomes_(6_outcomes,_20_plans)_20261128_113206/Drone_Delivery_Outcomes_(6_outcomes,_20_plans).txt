@@ -1,0 +1,279 @@
+
+======================================================================
+Drone Delivery Outcomes (6 outcomes, 20 plans)
+======================================================================
+Timestamp: 20261128_113206
+Mode: Big-M
+Objectives (6): ['on_time_intact', 'late_intact', 'on_time_damaged', 'late_damaged', 'returned', 'lost']
+Plans: ['route_highway', 'route_residential', 'route_park', 'route_direct', 'route_cautious', 'route_express', 'route_rooftop', 'route_riverside', 'route_hub', 'route_tunnel', 'route_highway_storm', 'route_residential_storm', 'route_park_storm', 'route_direct_storm', 'route_cautious_storm', 'route_express_storm', 'route_rooftop_storm', 'route_riverside_storm', 'route_hub_storm', 'route_tunnel_storm']
+Comparisons (190):
+  (route_highway, route_residential, ?) [incomparable]
+  (route_highway, route_park, ?) [incomparable]
+  (route_highway, route_direct, ?) [incomparable]
+  (route_highway, route_cautious, ?) [incomparable]
+  (route_highway, route_express, ?) [incomparable]
+  (route_highway, route_rooftop, ?) [incomparable]
+  (route_highway, route_riverside, ?) [incomparable]
+  (route_highway, route_hub, ?) [incomparable]
+  (route_highway, route_tunnel, ?) [incomparable]
+  (route_highway, route_highway_storm, 1) [preferred]
+  (route_highway, route_residential_storm, 1) [preferred]
+  (route_highway, route_park_storm, 1) [preferred]
+  (route_highway, route_direct_storm, 1) [preferred]
+  (route_highway, route_cautious_storm, ?) [incomparable]
+  (route_highway, route_express_storm, 1) [preferred]
+  (route_highway, route_rooftop_storm, 1) [preferred]
+  (route_highway, route_riverside_storm, 1) [preferred]
+  (route_highway, route_hub_storm, ?) [incomparable]
+  (route_highway, route_tunnel_storm, ?) [incomparable]
+  (route_residential, route_park, ?) [incomparable]
+  (route_residential, route_direct, ?) [incomparable]
+  (route_residential, route_cautious, ?) [incomparable]
+  (route_residential, route_express, ?) [incomparable]
+  (route_residential, route_rooftop, ?) [incomparable]
+  (route_residential, route_riverside, ?) [incomparable]
+  (route_residential, route_hub, ?) [incomparable]
+  (route_residential, route_tunnel, ?) [incomparable]
+  (route_residential, route_highway_storm, ?) [incomparable]
+  (route_residential, route_residential_storm, 1) [preferred]
+  (route_residential, route_park_storm, ?) [incomparable]
+  (route_residential, route_direct_storm, ?) [incomparable]
+  (route_residential, route_cautious_storm, ?) [incomparable]
+  (route_residential, route_express_storm, ?) [incomparable]
+  (route_residential, route_rooftop_storm, ?) [incomparable]
+  (route_residential, route_riverside_storm, 1) [preferred]
+  (route_residential, route_hub_storm, ?) [incomparable]
+  (route_residential, route_tunnel_storm, ?) [incomparable]
+  (route_park, route_direct, ?) [incomparable]
+  (route_park, route_cautious, ?) [incomparable]
+  (route_park, route_express, ?) [incomparable]
+  (route_park, route_rooftop, ?) [incomparable]
+  (route_park, route_riverside, ?) [incomparable]
+  (route_park, route_hub, ?) [incomparable]
+  (route_park, route_tunnel, ?) [incomparable]
+  (route_park, route_highway_storm, 1) [preferred]
+  (route_park, route_residential_storm, 1) [preferred]
+  (route_park, route_park_storm, 1) [preferred]
+  (route_park, route_direct_storm, 1) [preferred]
+  (route_park, route_cautious_storm, ?) [incomparable]
+  (route_park, route_express_storm, 1) [preferred]
+  (route_park, route_rooftop_storm, 1) [preferred]
+  (route_park, route_riverside_storm, 1) [preferred]
+  (route_park, route_hub_storm, ?) [incomparable]
+  (route_park, route_tunnel_storm, ?) [incomparable]
+  (route_direct, route_cautious, ?) [incomparable]
+  (route_express, route_direct, 1) [preferred]
+  (route_direct, route_rooftop, ?) [incomparable]
+  (route_direct, route_riverside, ?) [incomparable]
+  (route_direct, route_hub, ?) [incomparable]
+  (route_direct, route_tunnel, ?) [incomparable]
+  (route_direct, route_highway_storm, 1) [preferred]
+  (route_direct, route_residential_storm, 1) [preferred]
+  (route_direct, route_park_storm, 1) [preferred]
+  (route_direct, route_direct_storm, 1) [preferred]
+  (route_direct, route_cautious_storm, ?) [incomparable]
+  (route_direct, route_express_storm, 1) [preferred]
+  (route_direct, route_rooftop_storm, 1) [preferred]
+  (route_direct, route_riverside_storm, 1) [preferred]
+  (route_direct, route_hub_storm, ?) [incomparable]
+  (route_direct, route_tunnel_storm, ?) [incomparable]
+  (route_cautious, route_express, ?) [incomparable]
+  (route_cautious, route_rooftop, ?) [incomparable]
+  (route_cautious, route_riverside, ?) [incomparable]
+  (route_cautious, route_hub, ?) [incomparable]
+  (route_cautious, route_tunnel, ?) [incomparable]
+  (route_cautious, route_highway_storm, ?) [incomparable]
+  (route_cautious, route_residential_storm, 1) [preferred]
+  (route_cautious, route_park_storm, ?) [incomparable]
+  (route_cautious, route_direct_storm, ?) [incomparable]
+  (route_cautious, route_cautious_storm, 1) [preferred]
+  (route_cautious, route_express_storm, ?) [incomparable]
+  (route_cautious, route_rooftop_storm, ?) [incomparable]
+  (route_cautious, route_riverside_storm, 1) [preferred]
+  (route_cautious, route_hub_storm, ?) [incomparable]
+  (route_cautious, route_tunnel_storm, 1) [preferred]
+  (route_express, route_rooftop, ?) [incomparable]
+  (route_express, route_riverside, ?) [incomparable]
+  (route_express, route_hub, ?) [incomparable]
+  (route_express, route_tunnel, ?) [incomparable]
+  (route_express, route_highway_storm, 1) [preferred]
+  (route_express, route_residential_storm, 1) [preferred]
+  (route_express, route_park_storm, 1) [preferred]
+  (route_express, route_direct_storm, 1) [preferred]
+  (route_express, route_cautious_storm, ?) [incomparable]
+  (route_express, route_express_storm, 1) [preferred]
+  (route_express, route_rooftop_storm, 1) [preferred]
+  (route_express, route_riverside_storm, 1) [preferred]
+  (route_express, route_hub_storm, ?) [incomparable]
+  (route_express, route_tunnel_storm, ?) [incomparable]
+  (route_rooftop, route_riverside, ?) [incomparable]
+  (route_rooftop, route_hub, ?) [incomparable]
+  (route_rooftop, route_tunnel, ?) [incomparable]
+  (route_rooftop, route_highway_storm, ?) [incomparable]
+  (route_rooftop, route_residential_storm, ?) [incomparable]
+  (route_rooftop, route_park_storm, ?) [incomparable]
+  (route_rooftop, route_direct_storm, ?) [incomparable]
+  (route_rooftop, route_cautious_storm, ?) [incomparable]
+  (route_rooftop, route_express_storm, ?) [incomparable]
+  (route_rooftop, route_rooftop_storm, 1) [preferred]
+  (route_rooftop, route_riverside_storm, 1) [preferred]
+  (route_rooftop, route_hub_storm, ?) [incomparable]
+  (route_rooftop, route_tunnel_storm, ?) [incomparable]
+  (route_riverside, route_hub, ?) [incomparable]
+  (route_riverside, route_tunnel, ?) [incomparable]
+  (route_riverside, route_highway_storm, ?) [incomparable]
+  (route_riverside, route_residential_storm, ?) [incomparable]
+  (route_riverside, route_park_storm, ?) [incomparable]
+  (route_riverside, route_direct_storm, ?) [incomparable]
+  (route_riverside, route_cautious_storm, ?) [incomparable]
+  (route_riverside, route_express_storm, ?) [incomparable]
+  (route_riverside, route_rooftop_storm, ?) [incomparable]
+  (route_riverside, route_riverside_storm, 1) [preferred]
+  (route_riverside, route_hub_storm, ?) [incomparable]
+  (route_riverside, route_tunnel_storm, ?) [incomparable]
+  (route_hub, route_tunnel, ?) [incomparable]
+  (route_hub, route_highway_storm, ?) [incomparable]
+  (route_hub, route_residential_storm, 1) [preferred]
+  (route_hub, route_park_storm, ?) [incomparable]
+  (route_hub, route_direct_storm, 1) [preferred]
+  (route_hub, route_cautious_storm, ?) [incomparable]
+  (route_hub, route_express_storm, ?) [incomparable]
+  (route_hub, route_rooftop_storm, ?) [incomparable]
+  (route_hub, route_riverside_storm, 1) [preferred]
+  (route_hub, route_hub_storm, 1) [preferred]
+  (route_hub, route_tunnel_storm, 1) [preferred]
+  (route_tunnel, route_highway_storm, ?) [incomparable]
+  (route_tunnel, route_residential_storm, ?) [incomparable]
+  (route_tunnel, route_park_storm, ?) [incomparable]
+  (route_tunnel, route_direct_storm, ?) [incomparable]
+  (route_tunnel, route_cautious_storm, ?) [incomparable]
+  (route_tunnel, route_express_storm, ?) [incomparable]
+  (route_tunnel, route_rooftop_storm, ?) [incomparable]
+  (route_tunnel, route_riverside_storm, ?) [incomparable]
+  (route_tunnel, route_hub_storm, ?) [incomparable]
+  (route_tunnel, route_tunnel_storm, 1) [preferred]
+  (route_highway_storm, route_residential_storm, ?) [incomparable]
+  (route_highway_storm, route_park_storm, ?) [incomparable]
+  (route_highway_storm, route_direct_storm, ?) [incomparable]
+  (route_highway_storm, route_cautious_storm, ?) [incomparable]
+  (route_highway_storm, route_express_storm, ?) [incomparable]
+  (route_highway_storm, route_rooftop_storm, ?) [incomparable]
+  (route_highway_storm, route_riverside_storm, ?) [incomparable]
+  (route_highway_storm, route_hub_storm, ?) [incomparable]
+  (route_highway_storm, route_tunnel_storm, ?) [incomparable]
+  (route_residential_storm, route_park_storm, ?) [incomparable]
+  (route_residential_storm, route_direct_storm, ?) [incomparable]
+  (route_residential_storm, route_cautious_storm, ?) [incomparable]
+  (route_residential_storm, route_express_storm, ?) [incomparable]
+  (route_residential_storm, route_rooftop_storm, ?) [incomparable]
+  (route_residential_storm, route_riverside_storm, ?) [incomparable]
+  (route_residential_storm, route_hub_storm, ?) [incomparable]
+  (route_residential_storm, route_tunnel_storm, ?) [incomparable]
+  (route_park_storm, route_direct_storm, ?) [incomparable]
+  (route_park_storm, route_cautious_storm, ?) [incomparable]
+  (route_park_storm, route_express_storm, ?) [incomparable]
+  (route_park_storm, route_rooftop_storm, ?) [incomparable]
+  (route_park_storm, route_riverside_storm, ?) [incomparable]
+  (route_park_storm, route_hub_storm, ?) [incomparable]
+  (route_park_storm, route_tunnel_storm, ?) [incomparable]
+  (route_direct_storm, route_cautious_storm, ?) [incomparable]
+  (route_express_storm, route_direct_storm, 1) [preferred]
+  (route_direct_storm, route_rooftop_storm, ?) [incomparable]
+  (route_direct_storm, route_riverside_storm, ?) [incomparable]
+  (route_direct_storm, route_hub_storm, ?) [incomparable]
+  (route_direct_storm, route_tunnel_storm, ?) [incomparable]
+  (route_cautious_storm, route_express_storm, ?) [incomparable]
+  (route_cautious_storm, route_rooftop_storm, ?) [incomparable]
+  (route_cautious_storm, route_riverside_storm, ?) [incomparable]
+  (route_cautious_storm, route_hub_storm, ?) [incomparable]
+  (route_cautious_storm, route_tunnel_storm, ?) [incomparable]
+  (route_express_storm, route_rooftop_storm, ?) [incomparable]
+  (route_express_storm, route_riverside_storm, ?) [incomparable]
+  (route_express_storm, route_hub_storm, ?) [incomparable]
+  (route_express_storm, route_tunnel_storm, ?) [incomparable]
+  (route_rooftop_storm, route_riverside_storm, ?) [incomparable]
+  (route_rooftop_storm, route_hub_storm, ?) [incomparable]
+  (route_rooftop_storm, route_tunnel_storm, ?) [incomparable]
+  (route_riverside_storm, route_hub_storm, ?) [incomparable]
+  (route_riverside_storm, route_tunnel_storm, ?) [incomparable]
+  (route_hub_storm, route_tunnel_storm, ?) [incomparable]
+
+Ground truth Hasse edges (6):
+  late_intact ≽ on_time_intact
+  on_time_damaged ≽ on_time_intact
+  late_damaged ≽ late_intact
+  late_damaged ≽ on_time_damaged
+  lost ≽ late_damaged
+  lost ≽ returned
+
+Ground truth preorder after transitive closure (10 edges):
+  late_damaged ≽ late_intact
+  late_damaged ≽ on_time_damaged
+  late_damaged ≽ on_time_intact
+  late_intact ≽ on_time_intact
+  lost ≽ late_damaged
+  lost ≽ late_intact
+  lost ≽ on_time_damaged
+  lost ≽ on_time_intact
+  lost ≽ returned
+  on_time_damaged ≽ on_time_intact
+
+Plan values:
+  route_highway: {'on_time_intact': 60, 'late_intact': 5, 'on_time_damaged': 20, 'late_damaged': 4, 'returned': 6, 'lost': 5}
+  route_residential: {'on_time_intact': 15, 'late_intact': 65, 'on_time_damaged': 3, 'late_damaged': 10, 'returned': 6, 'lost': 1}
+  route_park: {'on_time_intact': 45, 'late_intact': 5, 'on_time_damaged': 25, 'late_damaged': 5, 'returned': 10, 'lost': 10}
+  route_direct: {'on_time_intact': 40, 'late_intact': 20, 'on_time_damaged': 10, 'late_damaged': 10, 'returned': 10, 'lost': 10}
+  route_cautious: {'on_time_intact': 10, 'late_intact': 40, 'on_time_damaged': 2, 'late_damaged': 8, 'returned': 38, 'lost': 2}
+  route_express: {'on_time_intact': 50, 'late_intact': 10, 'on_time_damaged': 10, 'late_damaged': 10, 'returned': 10, 'lost': 10}
+  route_rooftop: {'on_time_intact': 25, 'late_intact': 5, 'on_time_damaged': 35, 'late_damaged': 25, 'returned': 5, 'lost': 5}
+  route_riverside: {'on_time_intact': 10, 'late_intact': 30, 'on_time_damaged': 10, 'late_damaged': 40, 'returned': 5, 'lost': 5}
+  route_hub: {'on_time_intact': 30, 'late_intact': 35, 'on_time_damaged': 5, 'late_damaged': 5, 'returned': 20, 'lost': 5}
+  route_tunnel: {'on_time_intact': 5, 'late_intact': 45, 'on_time_damaged': 5, 'late_damaged': 15, 'returned': 25, 'lost': 5}
+  route_highway_storm: {'on_time_intact': 36.0, 'late_intact': 3.0, 'on_time_damaged': 12.0, 'late_damaged': 2.4, 'returned': 3.6, 'lost': 43.0}
+  route_residential_storm: {'on_time_intact': 9.0, 'late_intact': 39.0, 'on_time_damaged': 1.8, 'late_damaged': 6.0, 'returned': 3.6, 'lost': 40.6}
+  route_park_storm: {'on_time_intact': 27.0, 'late_intact': 3.0, 'on_time_damaged': 15.0, 'late_damaged': 3.0, 'returned': 6.0, 'lost': 46.0}
+  route_direct_storm: {'on_time_intact': 24.0, 'late_intact': 12.0, 'on_time_damaged': 6.0, 'late_damaged': 6.0, 'returned': 6.0, 'lost': 46.0}
+  route_cautious_storm: {'on_time_intact': 6.0, 'late_intact': 24.0, 'on_time_damaged': 1.2, 'late_damaged': 4.8, 'returned': 22.8, 'lost': 41.2}
+  route_express_storm: {'on_time_intact': 30.0, 'late_intact': 6.0, 'on_time_damaged': 6.0, 'late_damaged': 6.0, 'returned': 6.0, 'lost': 46.0}
+  route_rooftop_storm: {'on_time_intact': 15.0, 'late_intact': 3.0, 'on_time_damaged': 21.0, 'late_damaged': 15.0, 'returned': 3.0, 'lost': 43.0}
+  route_riverside_storm: {'on_time_intact': 6.0, 'late_intact': 18.0, 'on_time_damaged': 6.0, 'late_damaged': 24.0, 'returned': 3.0, 'lost': 43.0}
+  route_hub_storm: {'on_time_intact': 18.0, 'late_intact': 21.0, 'on_time_damaged': 3.0, 'late_damaged': 3.0, 'returned': 12.0, 'lost': 43.0}
+  route_tunnel_storm: {'on_time_intact': 3.0, 'late_intact': 27.0, 'on_time_damaged': 3.0, 'late_damaged': 9.0, 'returned': 15.0, 'lost': 43.0}
+
+Model built in 0.051936 sec
+  Variables: 2160
+  Constraints: 4865
+
+Solver finished in 0.043691 sec
+  Status: OPTIMAL
+  Feasible: True
+  Optimal: True
+  Objective value (preorder size): 10.0
+  Preorder edges (10):
+    on_time_intact >= late_intact
+    on_time_intact >= on_time_damaged
+    on_time_intact >= late_damaged
+    late_intact >= late_damaged
+    on_time_damaged >= late_damaged
+    on_time_intact >= lost
+    late_intact >= lost
+    on_time_damaged >= lost
+    late_damaged >= lost
+    returned >= lost
+
+Verification:
+  Verified: True
+  Comparisons checked: 190
+  Violations: 0
+
+Timing:
+  Construction time: 0.051936 sec
+  Solver time:       0.043691 sec
+  Total time:        0.095964 sec
+  comparison_constraints: 0.033926 sec
+  constraint_addition: 0.037435 sec
+  solver_time: 0.043328 sec
+  total_build: 0.051879 sec
+  transitivity_constraints: 0.002307 sec
+  variable_creation: 0.011744 sec
+  y_computation_constraints: 0.001201 sec

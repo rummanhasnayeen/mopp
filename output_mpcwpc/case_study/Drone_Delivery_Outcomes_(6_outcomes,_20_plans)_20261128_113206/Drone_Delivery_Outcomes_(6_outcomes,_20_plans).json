@@ -1,0 +1,162 @@
+{
+  "timestamp": "20261128_113206",
+  "title": "Drone Delivery Outcomes (6 outcomes, 20 plans)",
+  "mode": "big_m",
+  "inputs": {
+    "num_objectives": 6,
+    "objectives": [
+      "on_time_intact",
+      "late_intact",
+      "on_time_damaged",
+      "late_damaged",
+      "returned",
+      "lost"
+    ],
+    "num_plans": 20,
+    "num_comparisons": 190,
+    "ground_truth_hasse": [
+      [
+        "late_intact",
+        "on_time_intact"
+      ],
+      [
+        "on_time_damaged",
+        "on_time_intact"
+      ],
+      [
+        "late_damaged",
+        "late_intact"
+      ],
+      [
+        "late_damaged",
+        "on_time_damaged"
+      ],
+      [
+        "lost",
+        "late_damaged"
+      ],
+      [
+        "lost",
+        "returned"
+      ]
+    ],
+    "ground_truth_hasse_size": 6,
+    "ground_truth_preorder": [
+      [
+        "late_intact",
+        "on_time_intact"
+      ],
+      [
+        "on_time_damaged",
+        "on_time_intact"
+      ],
+      [
+        "late_damaged",
+        "on_time_damaged"
+      ],
+      [
+        "late_damaged",
+        "late_intact"
+      ],
+      [
+        "late_damaged",
+        "on_time_intact"
+      ],
+      [
+        "lost",
+        "on_time_damaged"
+      ],
+      [
+        "lost",
+        "late_damaged"
+      ],
+      [
+        "lost",
+        "late_intact"
+      ],
+      [
+        "lost",
+        "on_time_intact"
+      ],
+      [
+        "lost",
+        "returned"
+      ]
+    ],
+    "ground_truth_preorder_size": 10
+  },
+  "model_stats": {
+    "num_variables": 2160,
+    "num_constraints": 4865
+  },
+  "result": {
+    "status": "OPTIMAL",
+    "feasible": true,
+    "optimal": true,
+    "objective_value": 10.0,
+    "preorder_size": 10,
+    "preorder_edges": [
+      [
+        "late_intact",
+        "on_time_intact"
+      ],
+      [
+        "on_time_damaged",
+        "on_time_intact"
+      ],
+      [
+        "late_damaged",
+        "on_time_intact"
+      ],
+      [
+        "late_damaged",
+        "late_intact"
+      ],
+      [
+        "late_damaged",
+        "on_time_damaged"
+      ],
+      [
+        "lost",
+        "on_time_intact"
+      ],
+      [
+        "lost",
+        "late_intact"
+      ],
+      [
+        "lost",
+        "on_time_damaged"
+      ],
+      [
+        "lost",
+        "late_damaged"
+      ],
+      [
+        "lost",
+        "returned"
+      ]
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "preorder_size": 10,
+    "num_comparisons_checked": 190,
+    "violations": [],
+    "num_violations": 0
+  },
+  "timing": {
+    "construction_time_sec": 0.051935791969299316,
+    "solver_time_sec": 0.04369104199577123,
+    "total_time_sec": 0.09596387494821101,
+    "detailed_intervals": {
+      "variable_creation": 0.011744166957214475,
+      "transitivity_constraints": 0.0023067910224199295,
+      "y_computation_constraints": 0.0012007500045001507,
+      "comparison_constraints": 0.03392554190941155,
+      "constraint_addition": 0.037434833007864654,
+      "total_build": 0.05187866697087884,
+      "solver_time": 0.043327791034244
+    }
+  }
+}

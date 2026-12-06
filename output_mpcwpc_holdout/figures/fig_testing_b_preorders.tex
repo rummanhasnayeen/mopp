@@ -1,0 +1,68 @@
+% Needs in the preamble:
+%   \usepackage{tikz}
+%   \usetikzlibrary{arrows.meta}
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[scale=1.00]
+\tikzset{
+  obj/.style={circle, draw=black, thick, minimum size=5.6mm, inner sep=0pt, font=\scriptsize, fill=white},
+  keep/.style={black, thick},
+  extra/.style={orange!85!black, thick, dash pattern=on 3pt off 1.6pt},
+  miss/.style={gray, thick, dotted},
+  >={Stealth[length=1.7mm]}
+}
+\begin{scope}[xshift=0.00cm]
+  \node[obj] (g4) at (-0.40,0.00) {$o_{4}$};
+  \node[obj] (g1) at (1.60,0.00) {$o_{1}$};
+  \node[obj] (g7) at (3.40,0.00) {$o_{7}$};
+  \node[obj] (g6) at (0.90,1.30) {$o_{6}$};
+  \node[obj] (g5) at (2.30,1.30) {$o_{5}$};
+  \node[obj] (g2) at (3.80,1.30) {$o_{2}$};
+  \node[obj] (g3) at (0.50,2.60) {$o_{3}$};
+  \node[obj] (g8) at (2.20,2.60) {$o_{8}$};
+  \node[obj] (g10) at (-0.20,3.90) {$o_{10}$};
+  \node[obj] (g9) at (3.00,3.90) {$o_{9}$};
+  \draw[->, keep] (g1) -- (g5);
+  \draw[->, keep] (g1) -- (g6);
+  \draw[->, keep] (g2) -- (g9);
+  \draw[->, keep] (g3) -- (g10);
+  \draw[->, keep] (g4) -- (g3);
+  \draw[->, keep] (g5) -- (g8);
+  \draw[->, keep] (g6) -- (g3);
+  \draw[->, keep] (g7) -- (g2);
+  \draw[->, keep] (g8) -- (g10);
+  \draw[->, keep] (g8) -- (g9);
+  \node[font=\small] at (1.70,-0.95) {(a) Ground truth};
+\end{scope}
+\begin{scope}[xshift=4.80cm]
+  \node[obj] (r4) at (-0.40,0.00) {$o_{4}$};
+  \node[obj] (r1) at (1.60,0.00) {$o_{1}$};
+  \node[obj] (r7) at (3.40,0.00) {$o_{7}$};
+  \node[obj] (r6) at (0.90,1.30) {$o_{6}$};
+  \node[obj] (r5) at (2.30,1.30) {$o_{5}$};
+  \node[obj] (r2) at (3.80,1.30) {$o_{2}$};
+  \node[obj] (r3) at (0.50,2.60) {$o_{3}$};
+  \node[obj] (r8) at (2.20,2.60) {$o_{8}$};
+  \node[obj] (r10) at (-0.20,3.90) {$o_{10}$};
+  \node[obj] (r9) at (3.00,3.90) {$o_{9}$};
+  \draw[->, keep] (r1) -- (r6);
+  \draw[->, keep] (r2) -- (r9);
+  \draw[->, keep] (r3) -- (r10);
+  \draw[->, keep] (r4) -- (r10);
+  \draw[->, keep] (r5) -- (r10);
+  \draw[->, keep] (r5) -- (r8);
+  \draw[->, keep] (r6) -- (r3);
+  \draw[->, keep] (r7) -- (r9);
+  \draw[->, keep] (r8) -- (r9);
+  \draw[->, miss] (r1) -- (r5);
+  \draw[->, miss] (r4) -- (r3);
+  \draw[->, miss] (r7) -- (r2);
+  \draw[->, miss] (r8) -- (r10);
+  \node[font=\small] at (1.70,-0.95) {(b) Recovered};
+\end{scope}
+\end{tikzpicture}%
+}
+\caption{Scalability Test~B (iteration~2: $10$ Hasse edges, $19$ ground-truth relations, $100$ training comparisons): ground-truth preorder (left) and the preorder recovered by the solver (right), drawn as Hasse-style diagrams (an arrow $o\rightarrow o'$ means $o'\succeq o$). Solid arrows in the recovered preorder are relations implied by the ground truth ($13$ of $19$ recovered); dotted gray arrows are ground-truth relations that were not recovered.}
+\label{fig:testing_b_preorders}
+\end{figure}

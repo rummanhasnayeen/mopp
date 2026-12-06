@@ -1,0 +1,92 @@
+{
+  "timestamp": "20261206_135336",
+  "title": "Mars Rover Verification Sample",
+  "mode": "big_m",
+  "inputs": {
+    "num_objectives": 4,
+    "objectives": [
+      "o1",
+      "o2",
+      "o3",
+      "o4"
+    ],
+    "num_plans": 15,
+    "num_comparisons": 105,
+    "ground_truth_hasse": [
+      [
+        "o2",
+        "o1"
+      ],
+      [
+        "o3",
+        "o1"
+      ],
+      [
+        "o3",
+        "o4"
+      ]
+    ],
+    "ground_truth_hasse_size": 3,
+    "ground_truth_preorder": [
+      [
+        "o2",
+        "o1"
+      ],
+      [
+        "o3",
+        "o4"
+      ],
+      [
+        "o3",
+        "o1"
+      ]
+    ],
+    "ground_truth_preorder_size": 3
+  },
+  "model_stats": {
+    "num_variables": 468,
+    "num_constraints": 1359
+  },
+  "result": {
+    "status": "OPTIMAL",
+    "feasible": true,
+    "optimal": true,
+    "objective_value": 3.0,
+    "preorder_size": 3,
+    "preorder_edges": [
+      [
+        "o2",
+        "o1"
+      ],
+      [
+        "o3",
+        "o1"
+      ],
+      [
+        "o3",
+        "o4"
+      ]
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "preorder_size": 3,
+    "num_comparisons_checked": 105,
+    "violations": [],
+    "num_violations": 0
+  },
+  "timing": {
+    "construction_time_sec": 0.01031124999281019,
+    "solver_time_sec": 0.0029883329989388585,
+    "total_time_sec": 0.013380250078625977,
+    "detailed_intervals": {
+      "variable_creation": 0.0013524580281227827,
+      "transitivity_constraints": 0.0001687919721007347,
+      "y_computation_constraints": 0.00043237500358372927,
+      "comparison_constraints": 0.008128499961458147,
+      "constraint_addition": 0.008730166940949857,
+      "total_build": 0.010283707990311086,
+      "solver_time": 0.0029209579806774855
+    }
+  }
+}

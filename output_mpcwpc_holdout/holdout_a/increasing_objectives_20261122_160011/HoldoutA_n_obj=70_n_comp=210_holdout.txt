@@ -1,0 +1,21 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=70_n_comp=210
+======================================================================
+num_objectives: 70
+training_comparisons: 210
+testing_comparisons: 21
+pool_size: 1000
+training_plans: 420
+testing_plans: 42
+testing_plans_disjoint_from_training: True
+Solver status: TIME_LIMIT
+Training comparison labels: {'preferred': 6, 'incomparable': 204, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 0, 'incomparable': 21, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 69
+No feasible solution: recovery not available.
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 21
+No feasible solution: testing check not available.

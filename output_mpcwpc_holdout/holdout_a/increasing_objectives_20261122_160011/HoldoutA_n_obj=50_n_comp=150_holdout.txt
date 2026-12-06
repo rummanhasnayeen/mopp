@@ -1,0 +1,43 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=50_n_comp=150
+======================================================================
+num_objectives: 50
+training_comparisons: 150
+testing_comparisons: 15
+pool_size: 1000
+training_plans: 300
+testing_plans: 30
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 11, 'incomparable': 139, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 1, 'incomparable': 14, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 49
+Recovered preorder size |R|: 49
+Recovered ground-truth edges |G∩R|: 47
+Fraction of ground truth recovered: 47/49 = 0.9592
+Precision |G∩R|/|R|: 0.9592
+Exact match R == G: False
+Missed ground-truth edges (2): ['o_1 >= o_44', 'o_1 >= o_49']
+Extra (non-ground-truth) edges (2): ['o_49 >= o_44', 'o_44 >= o_49']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 15
+Consistent with recovered preorder: 14/15
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/1', '0': '0/0', '?': '14/14'}
+  (p450, p123) gt=? under_recovered=? consistent=True
+  (p263, p749) gt=? under_recovered=? consistent=True
+  (p216, p175) gt=1 under_recovered=? consistent=False
+  (p369, p397) gt=? under_recovered=? consistent=True
+  (p632, p58) gt=? under_recovered=? consistent=True
+  (p105, p86) gt=? under_recovered=? consistent=True
+  (p368, p415) gt=? under_recovered=? consistent=True
+  (p926, p24) gt=? under_recovered=? consistent=True
+  (p44, p386) gt=? under_recovered=? consistent=True
+  (p487, p609) gt=? under_recovered=? consistent=True
+  (p320, p433) gt=? under_recovered=? consistent=True
+  (p726, p538) gt=? under_recovered=? consistent=True
+  (p492, p472) gt=? under_recovered=? consistent=True
+  (p252, p466) gt=? under_recovered=? consistent=True
+  (p767, p562) gt=? under_recovered=? consistent=True

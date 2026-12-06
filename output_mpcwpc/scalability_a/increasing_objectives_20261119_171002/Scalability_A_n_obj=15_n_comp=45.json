@@ -1,0 +1,235 @@
+{
+  "timestamp": "20261119_171002",
+  "title": "Scalability_A_n_obj=15_n_comp=45",
+  "mode": "big_m",
+  "inputs": {
+    "num_objectives": 15,
+    "objectives": [
+      "o_1",
+      "o_2",
+      "o_3",
+      "o_4",
+      "o_5",
+      "o_6",
+      "o_7",
+      "o_8",
+      "o_9",
+      "o_10",
+      "o_11",
+      "o_12",
+      "o_13",
+      "o_14",
+      "o_15"
+    ],
+    "num_plans": 90,
+    "num_comparisons": 45,
+    "ground_truth_hasse": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ]
+    ],
+    "ground_truth_hasse_size": 14,
+    "ground_truth_preorder": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ]
+    ],
+    "ground_truth_preorder_size": 14
+  },
+  "model_stats": {
+    "num_variables": 2760,
+    "num_constraints": 6710
+  },
+  "result": {
+    "status": "OPTIMAL",
+    "feasible": true,
+    "optimal": true,
+    "objective_value": 14.0,
+    "preorder_size": 14,
+    "preorder_edges": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ]
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "preorder_size": 14,
+    "num_comparisons_checked": 45,
+    "violations": [],
+    "num_violations": 0
+  },
+  "timing": {
+    "construction_time_sec": 0.055611667048651725,
+    "solver_time_sec": 0.29198641696712,
+    "total_time_sec": 0.34784045798005536,
+    "detailed_intervals": {
+      "variable_creation": 0.0032741670147515833,
+      "transitivity_constraints": 0.016058792010881007,
+      "y_computation_constraints": 0.01711395801976323,
+      "comparison_constraints": 0.01779383298708126,
+      "constraint_addition": 0.05096766701899469,
+      "total_build": 0.05554483400192112,
+      "solver_time": 0.2907724159886129
+    }
+  }
+}

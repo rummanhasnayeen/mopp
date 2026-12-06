@@ -1,0 +1,114 @@
+Mars Rover Case Study (4x5 grid, horizon 8)
+======================================================================
+Timestamp: 20261206_125446   seed: 0
+
+1. ENVIRONMENT
+  row 0: . . . . .
+  row 1: . . I . .
+  row 2: . . . . .
+  row 3: L . R . .
+  L = lander (start, charger)   I = ice deposit (region A)   R = rock sample site (region B)
+  parameters: {'rows': 4, 'cols': 5, 'start': (3, 0), 'ice': (1, 2), 'rock': (3, 2), 'horizon': 8, 'p_intended': 0.8, 'p_perpendicular_each': 0.09999999999999998, 'actions': ['T', 'N', 'S', 'E', 'W']}
+  transition model check: {'max_abs_row_sum_error': 0.0, 'num_cells': 20, 'num_actions': 5, 'num_nonzero_transitions': 252}
+  objective monitor vs direct formula evaluation on 5000 random traces: 0 mismatches; state table ok: True
+  objectives (not mutually exclusive):
+    o1: ice, then rock   LTLf: (!b U a) & F(a & X F b)
+    o2: only ice (never rock)   LTLf: F a & G !b
+    o3: never ice until rock   LTLf: !a U b
+    o4: visit ice   LTLf: F a
+  value vector of each kind of trajectory (o1, o2, o3, o4):
+     N (neither region visited): [0, 0, 0, 0]
+    A1 (ice visited, rock never visited): [0, 1, 0, 1]
+    AB (ice first, rock visited later): [1, 0, 0, 1]
+    B1 (rock visited, ice never visited): [0, 0, 1, 0]
+    BA (rock first, ice visited later): [0, 0, 1, 1]
+  ground-truth preorder: o1 >= o2, o1 >= o3, o4 >= o3
+  ground-truth closure (3 relations): o1 >= o2, o4 >= o3, o1 >= o3
+
+2. INTRODUCTION EXAMPLE (4 trajectories, 4 comparisons)
+  rho1_ice_then_rock: 6 moves, values [1, 0, 0, 1], path 30 20 10 11 12 22 32
+  rho2_ice_only: 4 moves, values [0, 1, 0, 1], path 30 20 10 11 12
+  rho3_rock_then_ice: 4 moves, values [0, 0, 1, 1], path 30 31 32 22 12
+  rho4_rock_only: 2 moves, values [0, 0, 1, 0], path 30 31 32
+  comparisons: (rho1_ice_then_rock, rho2_ice_only, 1); (rho1_ice_then_rock, rho3_rock_then_ice, 1); (rho2_ice_only, rho4_rock_only, 1); (rho2_ice_only, rho3_rock_then_ice, ?)
+  Solver status: OPTIMAL   preorder size: 3   variables: 48   constraints: 97
+  Ground-truth preorder size: 3   recovered (ground-truth relations found / ground truth): 3/3
+  Exact match: True   extra relations: 0   missed relations: 0
+  Recovered relations: o1 >= o2, o1 >= o3, o4 >= o3
+  Solver verification (all comparisons reproduced): True
+  Independent consistency check: True
+  Construction 0.0192 s, solve 0.0101 s, total 0.0301 s
+  brute force over 4096 relations: 355 are preorders; 10 are consistent with the comparisons; minimum size 3; number of minimum-size consistent preorders: 1
+    minimum preorder: o1 >= o2, o1 >= o3, o4 >= o3
+  without (rho1_ice_then_rock, rho2_ice_only, 1): 1 minimum-size preorder(s), size 2
+  without (rho1_ice_then_rock, rho3_rock_then_ice, 1): 2 minimum-size preorder(s), size 2
+  without (rho2_ice_only, rho4_rock_only, 1): 2 minimum-size preorder(s), size 2
+  without (rho2_ice_only, rho3_rock_then_ice, ?): 4 minimum-size preorder(s), size 3
+
+3. VERIFICATION INSTANCE (15 training and 5 testing trajectories)
+  trajectories simulated on the MDP, grouped by the kind of trajectory (final monitor state):
+    tr_AB_1 [train] values [1, 0, 0, 1] from policy aimed at o1 (ice, then rock): 30 31 21 11 12 22 32 32 32
+    tr_AB_2 [train] values [1, 0, 0, 1] from policy aimed at o1 (ice, then rock): 30 20 21 20 21 11 12 22 32
+    tr_AB_3 [train] values [1, 0, 0, 1] from policy aimed at o1 (ice, then rock): 30 20 10 11 12 22 32 32 32
+    tr_AB_4 [test] values [1, 0, 0, 1] from policy aimed at o1 (ice, then rock): 30 20 21 22 12 22 23 33 32
+    tr_A1_1 [train] values [0, 1, 0, 1] from policy aimed at o2 (only ice): 30 20 20 21 11 12 12 12 12
+    tr_A1_2 [train] values [0, 1, 0, 1] from policy aimed at o2 (only ice): 30 20 10 11 12 12 12 12 12
+    tr_A1_3 [train] values [0, 1, 0, 1] from policy aimed at o2 (only ice): 30 31 30 20 21 11 12 12 12
+    tr_A1_4 [test] values [0, 1, 0, 1] from policy aimed at o2 (only ice): 30 31 21 20 21 11 12 12 12
+    tr_B1_1 [train] values [0, 0, 1, 0] from policy aimed at o3 (rock; ice never): 30 31 32 32 32 32 32 32 32
+    tr_B1_2 [train] values [0, 0, 1, 0] from policy aimed at o3 (rock; ice never): 30 20 30 31 32 32 32 32 32
+    tr_B1_3 [train] values [0, 0, 1, 0] from policy aimed at o3 (rock; ice never): 30 31 31 32 32 32 32 32 32
+    tr_B1_4 [test] values [0, 0, 1, 0] from policy aimed at o3 (rock; ice never): 30 31 21 31 32 32 32 32 32
+    tr_BA_1 [train] values [0, 0, 1, 1] from policy aimed at o3 and o4 (rock, then ice): 30 31 32 22 12 12 12 12 12
+    tr_BA_2 [train] values [0, 0, 1, 1] from policy aimed at o3 and o4 (rock, then ice): 30 31 32 22 21 11 12 12 12
+    tr_BA_3 [train] values [0, 0, 1, 1] from policy aimed at o3 and o4 (rock, then ice): 30 31 32 31 21 22 21 11 12
+    tr_BA_4 [test] values [0, 0, 1, 1] from policy aimed at o3 and o4 (rock, then ice): 30 30 31 32 22 22 12 12 12
+    tr_N_1 [train] values [0, 0, 0, 0] from uniformly random moves: 30 30 30 30 30 30 20 20 30
+    tr_N_2 [train] values [0, 0, 0, 0] from uniformly random moves: 30 30 30 30 30 20 20 30 30
+    tr_N_3 [train] values [0, 0, 0, 0] from uniformly random moves: 30 30 20 20 21 31 31 21 11
+    tr_N_4 [test] values [0, 0, 0, 0] from uniformly random moves: 30 30 30 30 30 30 20 10 11
+  training comparisons: 105  (preferred 81, incomparable 9, indifferent 15)
+  testing comparisons: 10  {'preferred': 9, 'incomparable': 1, 'indifferent': 0}
+  Solver status: OPTIMAL   preorder size: 3   variables: 468   constraints: 1359
+  Ground-truth preorder size: 3   recovered (ground-truth relations found / ground truth): 3/3
+  Exact match: True   extra relations: 0   missed relations: 0
+  Recovered relations: o1 >= o2, o1 >= o3, o4 >= o3
+  Solver verification (all comparisons reproduced): True
+  Independent consistency check: True
+  Construction 0.0106 s, solve 0.0030 s, total 0.0137 s
+  testing comparisons reproduced by the recovered preorder: 10/10   by label: {'1': '9/9', '0': '0/0', '?': '1/1'}
+
+4. POLICY SYNTHESIS WITH THE INFERRED PREORDER
+  inferred preorder equals the ground truth: True
+  Preorder used for planning (upper closures): o1^ = {o1}; o2^ = {o1, o2}; o3^ = {o1, o3, o4}; o4^ = {o4}
+  Weights: 150 raw (Dirichlet, floor 0.02) + 150 lifted, seed 0; horizon 8; dynamic program tie-break order ['T', 'N', 'S', 'E', 'W']
+  Distinct policies (value vector rounded to 0.01): 38
+    Pareto-optimal among them (no preorder): 38
+    weak-stochastic nondominated (inferred preorder): 12
+    Pareto-optimal but dominated under the preorder (eliminated): 26
+  
+  Representative nondominated policies (V = P(o1..o4 satisfied), U = lifted values):
+    [largest U1] (raw weights (0.28, 0.25, 0.22, 0.25))
+        V = (0.678, 0.237, 0.062, 0.952)   U = (0.678, 0.915, 1.691, 0.952)
+        final kind of trajectory: {'N': 0.023, 'A1': 0.237, 'AB': 0.678, 'B1': 0.025, 'BA': 0.036}
+        most likely path: 30 20 21 11 12 22 32 32 32   actions: NENESSTT
+    [largest U2] (raw weights (0.19, 0.15, 0.04, 0.62))
+        V = (0.678, 0.264, 0.022, 0.954)   U = (0.678, 0.942, 1.654, 0.954)
+        final kind of trajectory: {'N': 0.036, 'A1': 0.264, 'AB': 0.678, 'B1': 0.01, 'BA': 0.012}
+        most likely path: 30 20 21 11 12 22 32 32 32   actions: NENESSTT
+    [largest U3] (raw weights (0.28, 0.06, 0.25, 0.41))
+        V = (0.137, 0.041, 0.820, 0.948)   U = (0.137, 0.177, 1.904, 0.948)
+        final kind of trajectory: {'N': 0.003, 'A1': 0.041, 'AB': 0.137, 'B1': 0.05, 'BA': 0.77}
+        most likely path: 30 31 32 22 12 12 12 12 12   actions: EENNTTTT
+  
+  Without the preorder (equal raw weights): V = (0.000, 0.177, 0.820, 0.948)   U = (0.000, 0.177, 1.767, 0.948)   Pareto-optimal among computed: True
+    most likely path: 30 31 32 22 12 12 12 12 12   actions: EENNTTTT
+    dominated under the preorder by 3 computed nondominated policies
+    example dominating policy: V = (0.594, 0.151, 0.245, 0.949)   U = (0.594, 0.745, 1.788, 0.949)
+  
+  Safeguards:
+    DP vs 20000 simulated runs per policy: max |deviation| = 0.0068   (binomial standard error at most 0.0035)
+    lifted values vs mm._compute_lifted_values: max |difference| = 2.22e-16
+    dominating pairs inside the nondominated set (classified by the existing code): 0
+    eliminated Pareto policies not dominated by a nondominated one: 0
+    lifted-weight policies that turned out dominated: 0

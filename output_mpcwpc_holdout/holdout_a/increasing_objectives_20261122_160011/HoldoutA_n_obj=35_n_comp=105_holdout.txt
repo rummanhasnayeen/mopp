@@ -1,0 +1,39 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=35_n_comp=105
+======================================================================
+num_objectives: 35
+training_comparisons: 105
+testing_comparisons: 11
+pool_size: 1000
+training_plans: 210
+testing_plans: 22
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 6, 'incomparable': 99, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 0, 'incomparable': 11, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 34
+Recovered preorder size |R|: 34
+Recovered ground-truth edges |G∩R|: 32
+Fraction of ground truth recovered: 32/34 = 0.9412
+Precision |G∩R|/|R|: 0.9412
+Exact match R == G: False
+Missed ground-truth edges (2): ['o_1 >= o_17', 'o_1 >= o_2']
+Extra (non-ground-truth) edges (2): ['o_2 >= o_17', 'o_17 >= o_2']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 11
+Consistent with recovered preorder: 11/11
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/0', '0': '0/0', '?': '11/11'}
+  (p126, p848) gt=? under_recovered=? consistent=True
+  (p90, p309) gt=? under_recovered=? consistent=True
+  (p55, p561) gt=? under_recovered=? consistent=True
+  (p315, p909) gt=? under_recovered=? consistent=True
+  (p627, p751) gt=? under_recovered=? consistent=True
+  (p547, p799) gt=? under_recovered=? consistent=True
+  (p563, p593) gt=? under_recovered=? consistent=True
+  (p279, p633) gt=? under_recovered=? consistent=True
+  (p994, p82) gt=? under_recovered=? consistent=True
+  (p899, p503) gt=? under_recovered=? consistent=True
+  (p952, p569) gt=? under_recovered=? consistent=True

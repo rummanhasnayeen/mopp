@@ -1,0 +1,46 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=60_n_comp=180
+======================================================================
+num_objectives: 60
+training_comparisons: 180
+testing_comparisons: 18
+pool_size: 1000
+training_plans: 360
+testing_plans: 36
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 4, 'incomparable': 176, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 1, 'incomparable': 17, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 59
+Recovered preorder size |R|: 54
+Recovered ground-truth edges |G∩R|: 22
+Fraction of ground truth recovered: 22/59 = 0.3729
+Precision |G∩R|/|R|: 0.4074
+Exact match R == G: False
+Missed ground-truth edges (37): ['o_1 >= o_11', 'o_1 >= o_12', 'o_1 >= o_13', 'o_1 >= o_14', 'o_1 >= o_16', 'o_1 >= o_17', 'o_1 >= o_19', 'o_1 >= o_20', 'o_1 >= o_22', 'o_1 >= o_25', 'o_1 >= o_27', 'o_1 >= o_28', 'o_1 >= o_3', 'o_1 >= o_31', 'o_1 >= o_32', 'o_1 >= o_33', 'o_1 >= o_37', 'o_1 >= o_38', 'o_1 >= o_39', 'o_1 >= o_4', 'o_1 >= o_40', 'o_1 >= o_42', 'o_1 >= o_43', 'o_1 >= o_44', 'o_1 >= o_45', 'o_1 >= o_47', 'o_1 >= o_5', 'o_1 >= o_51', 'o_1 >= o_52', 'o_1 >= o_53', 'o_1 >= o_54', 'o_1 >= o_57', 'o_1 >= o_59', 'o_1 >= o_60', 'o_1 >= o_7', 'o_1 >= o_8', 'o_1 >= o_9']
+Extra (non-ground-truth) edges (32): ['o_19 >= o_11', 'o_38 >= o_12', 'o_57 >= o_13', 'o_7 >= o_14', 'o_38 >= o_16', 'o_8 >= o_17', 'o_38 >= o_20', 'o_38 >= o_25', 'o_22 >= o_27', 'o_38 >= o_3', 'o_38 >= o_31', 'o_38 >= o_32', 'o_59 >= o_33', 'o_22 >= o_37', 'o_22 >= o_39', 'o_5 >= o_4', 'o_44 >= o_40', 'o_5 >= o_42', 'o_38 >= o_43', 'o_40 >= o_44', 'o_19 >= o_45', 'o_38 >= o_47', 'o_38 >= o_51', 'o_38 >= o_52', 'o_28 >= o_53', 'o_38 >= o_54', 'o_13 >= o_57', 'o_33 >= o_59', 'o_19 >= o_60', 'o_14 >= o_7', 'o_17 >= o_8', 'o_38 >= o_9']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 18
+Consistent with recovered preorder: 17/18
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/1', '0': '0/0', '?': '17/17'}
+  (p879, p835) gt=? under_recovered=? consistent=True
+  (p912, p894) gt=? under_recovered=? consistent=True
+  (p827, p400) gt=? under_recovered=? consistent=True
+  (p212, p551) gt=? under_recovered=? consistent=True
+  (p37, p683) gt=? under_recovered=? consistent=True
+  (p211, p602) gt=? under_recovered=? consistent=True
+  (p876, p193) gt=? under_recovered=? consistent=True
+  (p693, p600) gt=? under_recovered=? consistent=True
+  (p109, p580) gt=? under_recovered=? consistent=True
+  (p798, p987) gt=? under_recovered=? consistent=True
+  (p419, p418) gt=? under_recovered=? consistent=True
+  (p891, p951) gt=? under_recovered=? consistent=True
+  (p969, p152) gt=? under_recovered=? consistent=True
+  (p391, p779) gt=1 under_recovered=? consistent=False
+  (p525, p642) gt=? under_recovered=? consistent=True
+  (p657, p346) gt=? under_recovered=? consistent=True
+  (p983, p882) gt=? under_recovered=? consistent=True
+  (p442, p50) gt=? under_recovered=? consistent=True

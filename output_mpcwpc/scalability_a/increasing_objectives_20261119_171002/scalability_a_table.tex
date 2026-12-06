@@ -1,0 +1,35 @@
+\begin{table}[tbp]
+\centering
+\caption{Scalability Test A: instance size, solver output, and runtime for \MPCwPCDEC.
+N: objectives, P: plans, C: comparisons, Pre.: preorder size,
+Vars: variables, Cons.: constraints, CT: construction time (s), ST: solver time (s), Opt.: optimality status.}
+\label{tab:mpcwpc_scalability_summary}
+\footnotesize
+\setlength{\tabcolsep}{1.0pt}
+\renewcommand{\arraystretch}{0.85}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{N} & \textbf{P} & \textbf{C} & \textbf{Pre.} & \textbf{Vars} & \textbf{Cons.} & \textbf{CT} & \textbf{ST} & \textbf{Opt.}\\
+\hline
+10  & 60   & 30  & 9 & 1,210 & 2,492 & 0.05 & 0.12 & True \\
+15  & 90   & 45  & 14 & 2,760 & 6,710 & 0.06 & 0.29 & True \\
+20  & 120  & 60  & 18 & 5,040 & 14,013 & 0.12 & 0.63 & True \\
+25  & 150  & 75  & 24 & 7,900 & 24,992 & 0.22 & 1.08 & True \\
+30  & 180  & 90  & 29 & 11,250 & 40,306 & 0.35 & 1.47 & True \\
+35  & 210  & 105 & 34 & 15,575 & 61,206 & 0.53 & 2.87 & True \\
+40  & 240  & 120 & 39 & 20,240 & 87,787 & 0.78 & 4.86 & True \\
+45  & 270  & 135 & 44 & 25,920 & 121,492 & 1.10 & 16.40 & True \\
+50  & 300  & 150 & 49 & 32,000 & 162,441 & 1.83 & 9.30 & True \\
+55  & 330  & 165 & 54 & 38,610 & 211,518 & 2.30 & 10.43 & True \\
+60  & 360  & 180 & 59 & 45,960 & 269,687 & 2.90 & 12.80 & True \\
+65  & 390  & 195 & 64 & 54,210 & 337,860 & 3.20 & 17.92 & True \\
+70  & 420  & 210 & 69 & 62,860 & 416,279 & 3.86 & 19.92 & True \\
+75  & 450  & 225 & 73 & 72,225 & 506,014 & 5.09 & 70.17 & True \\
+80  & 480  & 240 & 79 & 82,160 & 607,668 & 6.20 & 63.78 & True \\
+85  & 510  & 255 & 84 & 92,820 & 722,148 & 7.06 & 46.01 & True \\
+90  & 540  & 270 & 89 & 103,770 & 849,764 & 8.34 & 41.32 & True \\
+95  & 570  & 285 & 94 & 116,090 & 992,358 & 10.09 & 92.52 & True \\
+100 & 600  & 300 & --- & 129,100 & 1,149,992 & 11.65 & 300.19 & Time Limit \\
+\hline
+\end{tabular}%
+\end{table}

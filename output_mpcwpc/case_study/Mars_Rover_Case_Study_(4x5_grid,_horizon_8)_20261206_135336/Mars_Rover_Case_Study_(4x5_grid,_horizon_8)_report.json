@@ -1,0 +1,194 @@
+{
+  "title": "Mars Rover Case Study (4x5 grid, horizon 8)",
+  "timestamp": "20261206_135336",
+  "seed": 0,
+  "environment": {
+    "rows": 4,
+    "cols": 5,
+    "start": [
+      3,
+      0
+    ],
+    "ice": [
+      1,
+      2
+    ],
+    "rock": [
+      3,
+      2
+    ],
+    "horizon": 8,
+    "p_intended": 0.8,
+    "p_perpendicular_each": 0.09999999999999998,
+    "actions": [
+      "T",
+      "N",
+      "S",
+      "E",
+      "W"
+    ]
+  },
+  "intro": {
+    "recovery": {
+      "available": true,
+      "gt_size": 3,
+      "recovered_size": 3,
+      "gt_edges_recovered": 3,
+      "recall": 1.0,
+      "precision": 1.0,
+      "fraction": "3/3",
+      "extra_edges": [],
+      "missed_edges": [],
+      "exact_match": true
+    },
+    "enumeration": {
+      "num_relations_enumerated": 4096,
+      "num_preorders": 355,
+      "num_consistent_preorders": 7,
+      "minimum_size": 3,
+      "num_minimum_preorders": 1,
+      "minimum_preorders": [
+        [
+          [
+            "o2",
+            "o1"
+          ],
+          [
+            "o3",
+            "o1"
+          ],
+          [
+            "o3",
+            "o4"
+          ]
+        ]
+      ]
+    },
+    "independent_consistency_check": true,
+    "timing": {
+      "construction_time_sec": 0.0028762499568983912,
+      "solver_time_sec": 0.0007881250930950046,
+      "total_time_sec": 0.0037457080325111747,
+      "detailed_intervals": {
+        "variable_creation": 0.0020446249982342124,
+        "transitivity_constraints": 0.00023429188877344131,
+        "y_computation_constraints": 0.00012920808512717485,
+        "comparison_constraints": 0.0004011249402537942,
+        "constraint_addition": 0.000765124917961657,
+        "total_build": 0.002866583992727101,
+        "solver_time": 0.000745333032682538
+      }
+    },
+    "model_stats": {
+      "num_variables": 48,
+      "num_constraints": 97
+    }
+  },
+  "verification": {
+    "num_training_comparisons": 105,
+    "training_label_counts": {
+      "preferred": 81,
+      "incomparable": 9,
+      "indifferent": 15
+    },
+    "num_testing_comparisons": 10,
+    "recovery": {
+      "available": true,
+      "gt_size": 3,
+      "recovered_size": 3,
+      "gt_edges_recovered": 3,
+      "recall": 1.0,
+      "precision": 1.0,
+      "fraction": "3/3",
+      "extra_edges": [],
+      "missed_edges": [],
+      "exact_match": true
+    },
+    "independent_consistency_check": true,
+    "testing": {
+      "num_heldout": 10,
+      "gt_label_distribution": {
+        "preferred": 9,
+        "incomparable": 1,
+        "indifferent": 0
+      },
+      "available": true,
+      "consistent": 10,
+      "fraction": "10/10",
+      "by_gt_label": {
+        "1": "9/9",
+        "0": "0/0",
+        "?": "1/1"
+      }
+    },
+    "timing": {
+      "construction_time_sec": 0.01031124999281019,
+      "solver_time_sec": 0.0029883329989388585,
+      "total_time_sec": 0.013380250078625977,
+      "detailed_intervals": {
+        "variable_creation": 0.0013524580281227827,
+        "transitivity_constraints": 0.0001687919721007347,
+        "y_computation_constraints": 0.00043237500358372927,
+        "comparison_constraints": 0.008128499961458147,
+        "constraint_addition": 0.008730166940949857,
+        "total_build": 0.010283707990311086,
+        "solver_time": 0.0029209579806774855
+      }
+    },
+    "model_stats": {
+      "num_variables": 468,
+      "num_constraints": 1359
+    }
+  },
+  "planning": {
+    "summary": {
+      "preorder_closure": [
+        [
+          "o2",
+          "o1"
+        ],
+        [
+          "o3",
+          "o4"
+        ],
+        [
+          "o3",
+          "o1"
+        ]
+      ],
+      "upper_closures": {
+        "o1": [
+          "o1"
+        ],
+        "o2": [
+          "o1",
+          "o2"
+        ],
+        "o3": [
+          "o1",
+          "o3",
+          "o4"
+        ],
+        "o4": [
+          "o4"
+        ]
+      },
+      "num_weight_vectors": 300,
+      "weights_per_kind": 150,
+      "seed": 0,
+      "distinct_policies_rounded_to_0.01": 38,
+      "pareto_optimal": 38,
+      "weak_stochastic_nondominated": 12,
+      "pareto_but_dominated_under_preorder": 26,
+      "seconds": 1.3972501250682399
+    },
+    "safeguards": {
+      "num_simulation_runs_per_policy": 20000,
+      "max_abs_deviation_dp_vs_simulation": 0.006809039999999933,
+      "max_abs_difference_lifted_values_vs_existing_code": 2.220446049250313e-16,
+      "dominating_pairs_inside_nondominated_set": [],
+      "eliminated_policies_not_dominated_by_a_nondominated_one": [],
+      "lifted_weight_policies_that_are_dominated": 0
+    }
+  }
+}

@@ -1,0 +1,60 @@
+
+======================================================================
+Mars Rover Intro Sample
+======================================================================
+Timestamp: 20261206_135336
+Mode: Big-M
+Objectives (4): ['o1', 'o2', 'o3', 'o4']
+Plans: ['rho1_ice_then_rock', 'rho2_ice_only', 'rho3_rock_then_ice', 'rho4_rock_only']
+Comparisons (4):
+  (rho1_ice_then_rock, rho2_ice_only, 1) [preferred]
+  (rho1_ice_then_rock, rho3_rock_then_ice, 1) [preferred]
+  (rho2_ice_only, rho4_rock_only, 1) [preferred]
+  (rho2_ice_only, rho3_rock_then_ice, ?) [incomparable]
+
+Ground truth Hasse edges (3):
+  o2 ≽ o1
+  o3 ≽ o1
+  o3 ≽ o4
+
+Ground truth preorder after transitive closure (3 edges):
+  o2 ≽ o1
+  o3 ≽ o1
+  o3 ≽ o4
+
+Plan values:
+  rho1_ice_then_rock: {'o1': 1, 'o2': 0, 'o3': 0, 'o4': 1}
+  rho2_ice_only: {'o1': 0, 'o2': 1, 'o3': 0, 'o4': 1}
+  rho3_rock_then_ice: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 1}
+  rho4_rock_only: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 0}
+
+Model built in 0.002876 sec
+  Variables: 48
+  Constraints: 97
+
+Solver finished in 0.000788 sec
+  Status: OPTIMAL
+  Feasible: True
+  Optimal: True
+  Objective value (preorder size): 3.0
+  Preorder edges (3):
+    o1 >= o2
+    o1 >= o3
+    o4 >= o3
+
+Verification:
+  Verified: True
+  Comparisons checked: 4
+  Violations: 0
+
+Timing:
+  Construction time: 0.002876 sec
+  Solver time:       0.000788 sec
+  Total time:        0.003746 sec
+  comparison_constraints: 0.000401 sec
+  constraint_addition: 0.000765 sec
+  solver_time: 0.000745 sec
+  total_build: 0.002867 sec
+  transitivity_constraints: 0.000234 sec
+  variable_creation: 0.002045 sec
+  y_computation_constraints: 0.000129 sec

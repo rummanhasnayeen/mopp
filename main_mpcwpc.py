@@ -1300,12 +1300,18 @@ def run_scalability_baseline_experiments(
 
 
 if __name__ == "__main__":
-    run_scalability_baseline_experiments()
-    # run_scalability_b_informed_experiments(
-    #     num_objectives=20,
-    #     num_comparisons=100,
-    #     num_informative=3,
-    #     initial_edges=15,
-    #     edge_increment=5,
-    #     seed=42,
-    # )
+    # run_scalability_baseline_experiments()
+    # Drone delivery case study (8 objectives, 6 plans, all 15 comparisons, Big-M mode)
+    # run_drone_delivery_example()
+    # Scalability Test A: n = 10, 15, ..., 100 objectives, 3n comparisons, 300 s limit, Big-M mode
+    # run_scalability_experiments()
+    # Scalability Test B (informed): n = 20 objectives, 100 comparisons + 3 informative pairs per iteration,
+    # Hasse edges 15, 20, 25, ..., 300 s limit, Big-M mode (same settings as the paper)
+    run_scalability_b_informed_experiments(
+        num_objectives=20,
+        num_comparisons=100,
+        num_informative=3,
+        initial_edges=15,
+        edge_increment=5,
+        seed=42,
+    )

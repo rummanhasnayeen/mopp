@@ -1,0 +1,172 @@
+
+======================================================================
+Mars Rover Verification Sample
+======================================================================
+Timestamp: 20261206_135336
+Mode: Big-M
+Objectives (4): ['o1', 'o2', 'o3', 'o4']
+Plans: ['tr_AB_1', 'tr_AB_2', 'tr_AB_3', 'tr_A1_1', 'tr_A1_2', 'tr_A1_3', 'tr_B1_1', 'tr_B1_2', 'tr_B1_3', 'tr_BA_1', 'tr_BA_2', 'tr_BA_3', 'tr_N_1', 'tr_N_2', 'tr_N_3']
+Comparisons (105):
+  (tr_AB_1, tr_AB_2, 0) [indifferent]
+  (tr_AB_1, tr_AB_3, 0) [indifferent]
+  (tr_AB_1, tr_A1_1, 1) [preferred]
+  (tr_AB_1, tr_A1_2, 1) [preferred]
+  (tr_AB_1, tr_A1_3, 1) [preferred]
+  (tr_AB_1, tr_B1_1, 1) [preferred]
+  (tr_AB_1, tr_B1_2, 1) [preferred]
+  (tr_AB_1, tr_B1_3, 1) [preferred]
+  (tr_AB_1, tr_BA_1, 1) [preferred]
+  (tr_AB_1, tr_BA_2, 1) [preferred]
+  (tr_AB_1, tr_BA_3, 1) [preferred]
+  (tr_AB_1, tr_N_1, 1) [preferred]
+  (tr_AB_1, tr_N_2, 1) [preferred]
+  (tr_AB_1, tr_N_3, 1) [preferred]
+  (tr_AB_2, tr_AB_3, 0) [indifferent]
+  (tr_AB_2, tr_A1_1, 1) [preferred]
+  (tr_AB_2, tr_A1_2, 1) [preferred]
+  (tr_AB_2, tr_A1_3, 1) [preferred]
+  (tr_AB_2, tr_B1_1, 1) [preferred]
+  (tr_AB_2, tr_B1_2, 1) [preferred]
+  (tr_AB_2, tr_B1_3, 1) [preferred]
+  (tr_AB_2, tr_BA_1, 1) [preferred]
+  (tr_AB_2, tr_BA_2, 1) [preferred]
+  (tr_AB_2, tr_BA_3, 1) [preferred]
+  (tr_AB_2, tr_N_1, 1) [preferred]
+  (tr_AB_2, tr_N_2, 1) [preferred]
+  (tr_AB_2, tr_N_3, 1) [preferred]
+  (tr_AB_3, tr_A1_1, 1) [preferred]
+  (tr_AB_3, tr_A1_2, 1) [preferred]
+  (tr_AB_3, tr_A1_3, 1) [preferred]
+  (tr_AB_3, tr_B1_1, 1) [preferred]
+  (tr_AB_3, tr_B1_2, 1) [preferred]
+  (tr_AB_3, tr_B1_3, 1) [preferred]
+  (tr_AB_3, tr_BA_1, 1) [preferred]
+  (tr_AB_3, tr_BA_2, 1) [preferred]
+  (tr_AB_3, tr_BA_3, 1) [preferred]
+  (tr_AB_3, tr_N_1, 1) [preferred]
+  (tr_AB_3, tr_N_2, 1) [preferred]
+  (tr_AB_3, tr_N_3, 1) [preferred]
+  (tr_A1_1, tr_A1_2, 0) [indifferent]
+  (tr_A1_1, tr_A1_3, 0) [indifferent]
+  (tr_A1_1, tr_B1_1, 1) [preferred]
+  (tr_A1_1, tr_B1_2, 1) [preferred]
+  (tr_A1_1, tr_B1_3, 1) [preferred]
+  (tr_A1_1, tr_BA_1, ?) [incomparable]
+  (tr_A1_1, tr_BA_2, ?) [incomparable]
+  (tr_A1_1, tr_BA_3, ?) [incomparable]
+  (tr_A1_1, tr_N_1, 1) [preferred]
+  (tr_A1_1, tr_N_2, 1) [preferred]
+  (tr_A1_1, tr_N_3, 1) [preferred]
+  (tr_A1_2, tr_A1_3, 0) [indifferent]
+  (tr_A1_2, tr_B1_1, 1) [preferred]
+  (tr_A1_2, tr_B1_2, 1) [preferred]
+  (tr_A1_2, tr_B1_3, 1) [preferred]
+  (tr_A1_2, tr_BA_1, ?) [incomparable]
+  (tr_A1_2, tr_BA_2, ?) [incomparable]
+  (tr_A1_2, tr_BA_3, ?) [incomparable]
+  (tr_A1_2, tr_N_1, 1) [preferred]
+  (tr_A1_2, tr_N_2, 1) [preferred]
+  (tr_A1_2, tr_N_3, 1) [preferred]
+  (tr_A1_3, tr_B1_1, 1) [preferred]
+  (tr_A1_3, tr_B1_2, 1) [preferred]
+  (tr_A1_3, tr_B1_3, 1) [preferred]
+  (tr_A1_3, tr_BA_1, ?) [incomparable]
+  (tr_A1_3, tr_BA_2, ?) [incomparable]
+  (tr_A1_3, tr_BA_3, ?) [incomparable]
+  (tr_A1_3, tr_N_1, 1) [preferred]
+  (tr_A1_3, tr_N_2, 1) [preferred]
+  (tr_A1_3, tr_N_3, 1) [preferred]
+  (tr_B1_1, tr_B1_2, 0) [indifferent]
+  (tr_B1_1, tr_B1_3, 0) [indifferent]
+  (tr_BA_1, tr_B1_1, 1) [preferred]
+  (tr_BA_2, tr_B1_1, 1) [preferred]
+  (tr_BA_3, tr_B1_1, 1) [preferred]
+  (tr_B1_1, tr_N_1, 1) [preferred]
+  (tr_B1_1, tr_N_2, 1) [preferred]
+  (tr_B1_1, tr_N_3, 1) [preferred]
+  (tr_B1_2, tr_B1_3, 0) [indifferent]
+  (tr_BA_1, tr_B1_2, 1) [preferred]
+  (tr_BA_2, tr_B1_2, 1) [preferred]
+  (tr_BA_3, tr_B1_2, 1) [preferred]
+  (tr_B1_2, tr_N_1, 1) [preferred]
+  (tr_B1_2, tr_N_2, 1) [preferred]
+  (tr_B1_2, tr_N_3, 1) [preferred]
+  (tr_BA_1, tr_B1_3, 1) [preferred]
+  (tr_BA_2, tr_B1_3, 1) [preferred]
+  (tr_BA_3, tr_B1_3, 1) [preferred]
+  (tr_B1_3, tr_N_1, 1) [preferred]
+  (tr_B1_3, tr_N_2, 1) [preferred]
+  (tr_B1_3, tr_N_3, 1) [preferred]
+  (tr_BA_1, tr_BA_2, 0) [indifferent]
+  (tr_BA_1, tr_BA_3, 0) [indifferent]
+  (tr_BA_1, tr_N_1, 1) [preferred]
+  (tr_BA_1, tr_N_2, 1) [preferred]
+  (tr_BA_1, tr_N_3, 1) [preferred]
+  (tr_BA_2, tr_BA_3, 0) [indifferent]
+  (tr_BA_2, tr_N_1, 1) [preferred]
+  (tr_BA_2, tr_N_2, 1) [preferred]
+  (tr_BA_2, tr_N_3, 1) [preferred]
+  (tr_BA_3, tr_N_1, 1) [preferred]
+  (tr_BA_3, tr_N_2, 1) [preferred]
+  (tr_BA_3, tr_N_3, 1) [preferred]
+  (tr_N_1, tr_N_2, 0) [indifferent]
+  (tr_N_1, tr_N_3, 0) [indifferent]
+  (tr_N_2, tr_N_3, 0) [indifferent]
+
+Ground truth Hasse edges (3):
+  o2 ≽ o1
+  o3 ≽ o1
+  o3 ≽ o4
+
+Ground truth preorder after transitive closure (3 edges):
+  o2 ≽ o1
+  o3 ≽ o1
+  o3 ≽ o4
+
+Plan values:
+  tr_AB_1: {'o1': 1, 'o2': 0, 'o3': 0, 'o4': 1}
+  tr_AB_2: {'o1': 1, 'o2': 0, 'o3': 0, 'o4': 1}
+  tr_AB_3: {'o1': 1, 'o2': 0, 'o3': 0, 'o4': 1}
+  tr_A1_1: {'o1': 0, 'o2': 1, 'o3': 0, 'o4': 1}
+  tr_A1_2: {'o1': 0, 'o2': 1, 'o3': 0, 'o4': 1}
+  tr_A1_3: {'o1': 0, 'o2': 1, 'o3': 0, 'o4': 1}
+  tr_B1_1: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 0}
+  tr_B1_2: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 0}
+  tr_B1_3: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 0}
+  tr_BA_1: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 1}
+  tr_BA_2: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 1}
+  tr_BA_3: {'o1': 0, 'o2': 0, 'o3': 1, 'o4': 1}
+  tr_N_1: {'o1': 0, 'o2': 0, 'o3': 0, 'o4': 0}
+  tr_N_2: {'o1': 0, 'o2': 0, 'o3': 0, 'o4': 0}
+  tr_N_3: {'o1': 0, 'o2': 0, 'o3': 0, 'o4': 0}
+
+Model built in 0.010311 sec
+  Variables: 468
+  Constraints: 1359
+
+Solver finished in 0.002988 sec
+  Status: OPTIMAL
+  Feasible: True
+  Optimal: True
+  Objective value (preorder size): 3.0
+  Preorder edges (3):
+    o1 >= o2
+    o1 >= o3
+    o4 >= o3
+
+Verification:
+  Verified: True
+  Comparisons checked: 105
+  Violations: 0
+
+Timing:
+  Construction time: 0.010311 sec
+  Solver time:       0.002988 sec
+  Total time:        0.013380 sec
+  comparison_constraints: 0.008128 sec
+  constraint_addition: 0.008730 sec
+  solver_time: 0.002921 sec
+  total_build: 0.010284 sec
+  transitivity_constraints: 0.000169 sec
+  variable_creation: 0.001352 sec
+  y_computation_constraints: 0.000432 sec

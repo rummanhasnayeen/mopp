@@ -1,0 +1,290 @@
+{
+  "title": "HoldoutA_n_obj=20_n_comp=60",
+  "header": {
+    "num_objectives": 20,
+    "training_comparisons": 60,
+    "heldout_comparisons": 6,
+    "pool_size": 1000,
+    "training_plans": 120,
+    "heldout_plans": 12,
+    "heldout_plans_disjoint_from_training": true
+  },
+  "solver_status": "OPTIMAL",
+  "train_label_counts": {
+    "preferred": 7,
+    "incomparable": 53,
+    "indifferent": 0
+  },
+  "ground_truth_edges": [
+    [
+      "o_2",
+      "o_1"
+    ],
+    [
+      "o_3",
+      "o_1"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_1"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_1"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ]
+  ],
+  "recovered_edges": [
+    [
+      "o_2",
+      "o_1"
+    ],
+    [
+      "o_3",
+      "o_1"
+    ],
+    [
+      "o_4",
+      "o_1"
+    ],
+    [
+      "o_5",
+      "o_1"
+    ],
+    [
+      "o_6",
+      "o_1"
+    ],
+    [
+      "o_7",
+      "o_1"
+    ],
+    [
+      "o_8",
+      "o_1"
+    ],
+    [
+      "o_9",
+      "o_1"
+    ],
+    [
+      "o_10",
+      "o_1"
+    ],
+    [
+      "o_11",
+      "o_1"
+    ],
+    [
+      "o_12",
+      "o_1"
+    ],
+    [
+      "o_13",
+      "o_1"
+    ],
+    [
+      "o_14",
+      "o_1"
+    ],
+    [
+      "o_15",
+      "o_1"
+    ],
+    [
+      "o_16",
+      "o_1"
+    ],
+    [
+      "o_17",
+      "o_1"
+    ],
+    [
+      "o_18",
+      "o_1"
+    ],
+    [
+      "o_19",
+      "o_1"
+    ],
+    [
+      "o_20",
+      "o_1"
+    ]
+  ],
+  "recovery": {
+    "available": true,
+    "gt_size": 19,
+    "recovered_size": 19,
+    "gt_edges_recovered": 19,
+    "recall": 1.0,
+    "precision": 1.0,
+    "fraction": "19/19",
+    "extra_edges": [],
+    "missed_edges": [],
+    "exact_match": true
+  },
+  "heldout": {
+    "num_heldout": 6,
+    "gt_label_distribution": {
+      "preferred": 0,
+      "incomparable": 6,
+      "indifferent": 0
+    },
+    "available": true,
+    "consistent": 6,
+    "fraction": "6/6",
+    "by_gt_label": {
+      "1": "0/0",
+      "0": "0/0",
+      "?": "6/6"
+    },
+    "rows": [
+      {
+        "pair": [
+          "p229",
+          "p621"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p733",
+          "p60"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p443",
+          "p778"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p49",
+          "p692"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p638",
+          "p485"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      },
+      {
+        "pair": [
+          "p125",
+          "p146"
+        ],
+        "gt_label": "?",
+        "label_under_preorder": "?",
+        "consistent": true
+      }
+    ]
+  },
+  "heldout_pairs": [
+    [
+      "p229",
+      "p621",
+      "?"
+    ],
+    [
+      "p733",
+      "p60",
+      "?"
+    ],
+    [
+      "p443",
+      "p778",
+      "?"
+    ],
+    [
+      "p49",
+      "p692",
+      "?"
+    ],
+    [
+      "p638",
+      "p485",
+      "?"
+    ],
+    [
+      "p125",
+      "p146",
+      "?"
+    ]
+  ]
+}

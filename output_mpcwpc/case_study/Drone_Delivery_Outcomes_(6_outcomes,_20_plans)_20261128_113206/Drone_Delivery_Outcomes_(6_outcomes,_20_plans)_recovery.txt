@@ -1,0 +1,13 @@
+Drone Delivery Outcomes (6 outcomes, 20 plans)
+======================================================================
+Outcomes: 6   Plans: 20   Comparisons: 190
+Labels: preferred=45  incomparable=145  indifferent=0
+Solver status: OPTIMAL   preorder size: 10   variables: 2160   constraints: 4865
+Ground-truth preorder size: 10
+Recovered (ground-truth relations found / ground truth): 10/10
+Exact match: True   extra relations: 0   missed relations: 0
+Extra (recovered, not in ground truth):
+Missed (in ground truth, not recovered):
+Solver verification (all comparisons reproduced): True
+Independent consistency check: True
+Total time: 0.0960 sec

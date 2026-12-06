@@ -1,0 +1,40 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutB_hasse=5_trans=10
+======================================================================
+iteration: 1
+num_objectives: 10
+hasse_edges: 5
+transitive_edges: 10
+training_comparisons: 100
+testing_comparisons: 10
+training_plans: 200
+testing_plans: 20
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 1, 'incomparable': 99, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 0, 'incomparable': 10, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 10
+Recovered preorder size |R|: 2
+Recovered ground-truth edges |G∩R|: 1
+Fraction of ground truth recovered: 1/10 = 0.1000
+Precision |G∩R|/|R|: 0.5000
+Exact match R == G: False
+Missed ground-truth edges (9): ['o_5 >= o_1', 'o_8 >= o_1', 'o_9 >= o_1', 'o_10 >= o_5', 'o_8 >= o_5', 'o_9 >= o_5', 'o_3 >= o_6', 'o_10 >= o_8', 'o_9 >= o_8']
+Extra (non-ground-truth) edges (1): ['o_6 >= o_5']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 10
+Consistent with recovered preorder: 10/10
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/0', '0': '0/0', '?': '10/10'}
+  (p469, p513) gt=? under_recovered=? consistent=True
+  (p800, p962) gt=? under_recovered=? consistent=True
+  (p27, p24) gt=? under_recovered=? consistent=True
+  (p558, p627) gt=? under_recovered=? consistent=True
+  (p523, p515) gt=? under_recovered=? consistent=True
+  (p517, p114) gt=? under_recovered=? consistent=True
+  (p592, p807) gt=? under_recovered=? consistent=True
+  (p269, p224) gt=? under_recovered=? consistent=True
+  (p133, p459) gt=? under_recovered=? consistent=True
+  (p400, p158) gt=? under_recovered=? consistent=True

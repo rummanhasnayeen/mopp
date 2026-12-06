@@ -1,0 +1,170 @@
+{
+  "timestamp": "20261122_160011",
+  "title": "HoldoutA_n_obj=10_n_comp=30",
+  "mode": "big_m",
+  "inputs": {
+    "num_objectives": 10,
+    "objectives": [
+      "o_1",
+      "o_2",
+      "o_3",
+      "o_4",
+      "o_5",
+      "o_6",
+      "o_7",
+      "o_8",
+      "o_9",
+      "o_10"
+    ],
+    "num_plans": 60,
+    "num_comparisons": 30,
+    "ground_truth_hasse": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ]
+    ],
+    "ground_truth_hasse_size": 9,
+    "ground_truth_preorder": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ]
+    ],
+    "ground_truth_preorder_size": 9
+  },
+  "model_stats": {
+    "num_variables": 1220,
+    "num_constraints": 2503
+  },
+  "result": {
+    "status": "OPTIMAL",
+    "feasible": true,
+    "optimal": true,
+    "objective_value": 9.0,
+    "preorder_size": 9,
+    "preorder_edges": [
+      [
+        "o_2",
+        "o_10"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_2"
+      ]
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "preorder_size": 9,
+    "num_comparisons_checked": 30,
+    "violations": [],
+    "num_violations": 0
+  },
+  "timing": {
+    "construction_time_sec": 0.022642500000074506,
+    "solver_time_sec": 0.12106858403421938,
+    "total_time_sec": 0.14386750000994653,
+    "detailed_intervals": {
+      "variable_creation": 0.00401049992069602,
+      "transitivity_constraints": 0.004079667036421597,
+      "y_computation_constraints": 0.0061217499896883965,
+      "comparison_constraints": 0.007815332966856658,
+      "constraint_addition": 0.018017792026512325,
+      "total_build": 0.02259445795789361,
+      "solver_time": 0.12042587506584823
+    }
+  }
+}

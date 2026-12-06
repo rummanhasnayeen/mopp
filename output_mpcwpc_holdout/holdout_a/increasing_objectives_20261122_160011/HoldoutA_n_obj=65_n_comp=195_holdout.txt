@@ -1,0 +1,48 @@
+======================================================================
+TESTING-COMPARISON REPORT: HoldoutA_n_obj=65_n_comp=195
+======================================================================
+num_objectives: 65
+training_comparisons: 195
+testing_comparisons: 20
+pool_size: 1000
+training_plans: 390
+testing_plans: 40
+testing_plans_disjoint_from_training: True
+Solver status: OPTIMAL
+Training comparison labels: {'preferred': 8, 'incomparable': 187, 'indifferent': 0}
+Testing comparison labels (ground truth): {'preferred': 1, 'incomparable': 19, 'indifferent': 0}
+
+--- Ground-truth preorder recovery ---
+Ground-truth preorder size |G|: 64
+Recovered preorder size |R|: 64
+Recovered ground-truth edges |G∩R|: 62
+Fraction of ground truth recovered: 62/64 = 0.9688
+Precision |G∩R|/|R|: 0.9688
+Exact match R == G: False
+Missed ground-truth edges (2): ['o_1 >= o_16', 'o_1 >= o_9']
+Extra (non-ground-truth) edges (2): ['o_9 >= o_16', 'o_16 >= o_9']
+
+--- Testing comparisons (plans never given to the solver) ---
+Testing comparisons: 20
+Consistent with recovered preorder: 19/20
+  by ground-truth label (1=preferred,0=indifferent,?=incomparable): {'1': '0/1', '0': '0/0', '?': '19/19'}
+  (p713, p377) gt=? under_recovered=? consistent=True
+  (p186, p802) gt=? under_recovered=? consistent=True
+  (p541, p589) gt=? under_recovered=? consistent=True
+  (p653, p829) gt=? under_recovered=? consistent=True
+  (p830, p134) gt=? under_recovered=? consistent=True
+  (p929, p46) gt=? under_recovered=? consistent=True
+  (p788, p639) gt=? under_recovered=? consistent=True
+  (p124, p705) gt=? under_recovered=? consistent=True
+  (p333, p593) gt=? under_recovered=? consistent=True
+  (p7, p880) gt=? under_recovered=? consistent=True
+  (p116, p0) gt=? under_recovered=? consistent=True
+  (p993, p759) gt=? under_recovered=? consistent=True
+  (p623, p800) gt=? under_recovered=? consistent=True
+  (p262, p164) gt=? under_recovered=? consistent=True
+  (p375, p502) gt=? under_recovered=? consistent=True
+  (p322, p279) gt=1 under_recovered=? consistent=False
+  (p799, p140) gt=? under_recovered=? consistent=True
+  (p975, p719) gt=? under_recovered=? consistent=True
+  (p984, p552) gt=? under_recovered=? consistent=True
+  (p172, p348) gt=? under_recovered=? consistent=True

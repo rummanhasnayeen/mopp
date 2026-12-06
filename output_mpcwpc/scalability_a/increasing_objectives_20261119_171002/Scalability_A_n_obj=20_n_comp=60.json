@@ -1,0 +1,296 @@
+{
+  "timestamp": "20261119_171002",
+  "title": "Scalability_A_n_obj=20_n_comp=60",
+  "mode": "big_m",
+  "inputs": {
+    "num_objectives": 20,
+    "objectives": [
+      "o_1",
+      "o_2",
+      "o_3",
+      "o_4",
+      "o_5",
+      "o_6",
+      "o_7",
+      "o_8",
+      "o_9",
+      "o_10",
+      "o_11",
+      "o_12",
+      "o_13",
+      "o_14",
+      "o_15",
+      "o_16",
+      "o_17",
+      "o_18",
+      "o_19",
+      "o_20"
+    ],
+    "num_plans": 120,
+    "num_comparisons": 60,
+    "ground_truth_hasse": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ],
+      [
+        "o_16",
+        "o_1"
+      ],
+      [
+        "o_17",
+        "o_1"
+      ],
+      [
+        "o_18",
+        "o_1"
+      ],
+      [
+        "o_19",
+        "o_1"
+      ],
+      [
+        "o_20",
+        "o_1"
+      ]
+    ],
+    "ground_truth_hasse_size": 19,
+    "ground_truth_preorder": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_7",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ],
+      [
+        "o_16",
+        "o_1"
+      ],
+      [
+        "o_17",
+        "o_1"
+      ],
+      [
+        "o_18",
+        "o_1"
+      ],
+      [
+        "o_19",
+        "o_1"
+      ],
+      [
+        "o_20",
+        "o_1"
+      ]
+    ],
+    "ground_truth_preorder_size": 19
+  },
+  "model_stats": {
+    "num_variables": 5040,
+    "num_constraints": 14013
+  },
+  "result": {
+    "status": "OPTIMAL",
+    "feasible": true,
+    "optimal": true,
+    "objective_value": 18.0,
+    "preorder_size": 18,
+    "preorder_edges": [
+      [
+        "o_2",
+        "o_1"
+      ],
+      [
+        "o_3",
+        "o_1"
+      ],
+      [
+        "o_4",
+        "o_1"
+      ],
+      [
+        "o_5",
+        "o_1"
+      ],
+      [
+        "o_6",
+        "o_1"
+      ],
+      [
+        "o_8",
+        "o_1"
+      ],
+      [
+        "o_9",
+        "o_1"
+      ],
+      [
+        "o_10",
+        "o_1"
+      ],
+      [
+        "o_11",
+        "o_1"
+      ],
+      [
+        "o_12",
+        "o_1"
+      ],
+      [
+        "o_13",
+        "o_1"
+      ],
+      [
+        "o_14",
+        "o_1"
+      ],
+      [
+        "o_15",
+        "o_1"
+      ],
+      [
+        "o_16",
+        "o_1"
+      ],
+      [
+        "o_17",
+        "o_1"
+      ],
+      [
+        "o_18",
+        "o_1"
+      ],
+      [
+        "o_19",
+        "o_1"
+      ],
+      [
+        "o_20",
+        "o_7"
+      ]
+    ]
+  },
+  "verification": {
+    "verified": true,
+    "preorder_size": 18,
+    "num_comparisons_checked": 60,
+    "violations": [],
+    "num_violations": 0
+  },
+  "timing": {
+    "construction_time_sec": 0.11666433402569965,
+    "solver_time_sec": 0.6342395829851739,
+    "total_time_sec": 0.7512684580287896,
+    "detailed_intervals": {
+      "variable_creation": 0.005154000013135374,
+      "transitivity_constraints": 0.039093124971259385,
+      "y_computation_constraints": 0.036996458016801625,
+      "comparison_constraints": 0.03269704198464751,
+      "constraint_addition": 0.10878745798254386,
+      "total_build": 0.11654987500514835,
+      "solver_time": 0.632168875017669
+    }
+  }
+}
